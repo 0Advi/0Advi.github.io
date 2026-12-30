@@ -56,19 +56,26 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .hero .wrap{padding-block:clamp(32px,6vh,72px);width:100%}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(79,193,198,.16);color:var(--cyan);font-weight:600;font-size:14.5px;margin-bottom:16px}
 .pill i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(79,193,198,.25)}
-.icb{width:46px;padding:0;justify-content:center}
+.btn.icb{width:46px;padding:0;justify-content:center}
 .avrow{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.hero-in{max-width:700px;padding:clamp(20px,3vw,34px);border-radius:24px;background:linear-gradient(120deg,rgba(11,20,51,.93),rgba(11,20,51,.84))}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px clamp(28px,4vw,56px);align-items:center;padding:clamp(22px,3.4vw,44px);border-radius:24px;background:linear-gradient(120deg,rgba(11,20,51,.94),rgba(11,20,51,.86))}
+.side{display:grid;gap:18px;justify-items:start}
+.side .avatar{width:120px;height:120px;font-size:38px}
+.facts2{display:grid;gap:0;width:100%;border-top:1px solid var(--line)}
+.facts2 div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts2 b{color:var(--mute);font-weight:500}
+.facts2 span{color:var(--soft)}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:auto minmax(0,1fr);align-items:center}.side .avatar{width:84px;height:84px;font-size:28px}.facts2{grid-column:1/-1}}
 .avatar{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--bg);font:800 22px "Red Hat Display",sans-serif;overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
-.hero h1{font-size:clamp(42px,7vw,78px);font-weight:800;letter-spacing:-.01em}
+.hero h1{font-size:clamp(40px,5.4vw,68px);font-weight:800;letter-spacing:-.01em}
 .role{font:700 clamp(19px,2.4vw,24px)/1.3 "Red Hat Display",sans-serif;color:var(--cyan);margin-top:14px}
 .lede{color:var(--soft);font-size:17.5px;margin-top:16px;max-width:58ch}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 16px "Red Hat Text",sans-serif;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:rgba(17,29,69,.8);cursor:pointer}
 .btn:hover{border-color:var(--cyan)}
 .btn.pri{background:var(--yel);border-color:var(--yel);color:var(--bg)}
-.btn svg{width:18px;height:18px}
+.btn svg{width:18px;height:18px;flex:none}
 .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;color:var(--mute);font-size:14.5px}
 .hint{margin-top:18px;font-size:13.5px;color:var(--mute)}
 
@@ -190,6 +197,15 @@ section{padding-block:clamp(64px,10vw,112px)}
 @media(max-width:820px){.ieee{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.certs{grid-template-columns:minmax(0,1fr)}}
 
+#rv{position:fixed;inset:0;z-index:25;background:rgba(5,10,28,.96);overflow-y:auto;overscroll-behavior:contain}
+#rv[hidden]{display:none}
+#rv .bar{position:sticky;top:0;z-index:2;background:rgba(11,20,51,.95);border-bottom:1px solid var(--line)}
+#rv .bar .wrap{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+#rv .t{font:700 17px "Red Hat Display",sans-serif}
+#rv .nav{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap}
+#rv .btn{min-height:44px;padding:0 16px}
+.paperv{max-width:900px;margin:24px auto 48px;padding:0 16px}
+.paperv img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
 #lb{position:fixed;inset:0;z-index:30;background:rgba(5,10,28,.92);display:grid;place-items:center;padding:20px}
 #lb[hidden]{display:none}
 #lb img{max-width:min(1200px,100%);max-height:86vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
@@ -231,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <a href="#certificates">Certificates</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-      <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      <a href="resume.pdf" target="_blank" rel="noopener" data-resume>Résumé</a>
     </div>
     <button class="calm" id="calm" type="button" aria-pressed="false" title="Pause the moving background">Pause background</button>
   </div>
@@ -241,18 +257,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-in">
+      <div>
       <div class="pill"><i aria-hidden="true"></i>Open to internships from January 2027</div>
-      <div class="avrow"><div class="avatar" id="avatar" aria-hidden="true">AKS</div><h1>Aditya Kumar Singh</h1></div>
+      <h1>Aditya Kumar Singh</h1>
       <p class="role">I build LLM agents, ML models and backend services that are safe to run.</p>
       <p class="lede">Final-year B.Tech (Honours) student in Computer Science (AI) at Manipal Institute of Technology, Bengaluru. Co-founder of a workflow SaaS with a live customer, and presenter at IEEE INDICON 2026. My strength is DevSecOps: making systems tested, secure and observable from the first commit.</p>
       <div class="cta">
-        <a class="btn pri" href="resume.pdf" target="_blank" rel="noopener">View résumé</a>
+        <a class="btn pri" href="resume.pdf" target="_blank" rel="noopener" data-resume>View résumé</a>
         <a class="btn" href="resume.pdf" download="Aditya_Kumar_Singh_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download</a>
         <a class="btn" href="#projects">See projects</a>
         <a class="btn icb" href="https://github.com/0Advi" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
         <a class="btn icb" href="https://www.linkedin.com/in/aditya-kumar-singh-6b6895286" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
       </div>
       <div class="meta"><span>Bengaluru, India</span><span>Graduating July 2027</span></div>
+      </div>
+      <aside class="side" aria-label="At a glance">
+        <div class="avatar" id="avatar" aria-hidden="true">AKS</div>
+        <div class="facts2">
+          <div><b>Now</b><span>Co-founder and developer, RetailExpansion</span></div>
+          <div><b>Studying</b><span>B.Tech (Honours), Computer Science (AI), MIT Bengaluru</span></div>
+          <div><b>Published</b><span>IEEE INDICON 2026 paper on calibrated risk prediction</span></div>
+          <div><b>Focus</b><span>LLM agents, machine learning, DevSecOps</span></div>
+        </div>
+      </aside>
     </div>
   </div>
 </header>
@@ -348,7 +375,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     <p>I'm looking for software, ML and DevSecOps internships starting January 2027. The quickest way to reach me is email.</p>
     <div class="cta">
       <a class="btn" href="mailto:adityakursingh2005@gmail.com">Email me</a>
-      <a class="btn alt" href="resume.pdf" target="_blank" rel="noopener">View résumé</a>
+      <a class="btn alt" href="resume.pdf" target="_blank" rel="noopener" data-resume>View résumé</a>
       <button class="btn alt" id="copy" type="button">Copy email</button><span id="copied" aria-live="polite"></span>
     </div>
     <p class="mail">adityakursingh2005@gmail.com</p>
@@ -373,6 +400,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     </div>
   </div></div>
   <div class="wrap dv" id="sheet-body"></div>
+</div>
+
+<div id="rv" role="dialog" aria-modal="true" aria-labelledby="rv-title" hidden>
+  <div class="bar"><div class="wrap">
+    <span class="t" id="rv-title">Résumé</span>
+    <div class="nav">
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+      <a class="btn pri" href="resume.pdf" download="Aditya_Kumar_Singh_Resume.pdf">Download</a>
+      <button class="ic" id="rv-close" type="button" aria-label="Close">×</button>
+    </div>
+  </div></div>
+  <div class="paperv"><img src="resume.jpg" alt="Résumé of Aditya Kumar Singh: experience, selected projects, publication, education and technical skills" width="1240" height="1754"></div>
 </div>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Certificate" hidden>
@@ -690,6 +729,7 @@ $('close').addEventListener('click',()=>hide(false));
 $('prev').addEventListener('click',()=>show(cur-1,false));
 $('next').addEventListener('click',()=>show(cur+1,false));
 addEventListener('keydown',e=>{
+  if(!$('rv').hidden)return;
   if(!$('lb').hidden){if(e.key==='Escape')closeLb();else if(e.key==='Tab'){e.preventDefault();$('lb-close').focus()}return}
   if(sheet.hidden)return;
   if(e.key==='Escape')hide(false);
@@ -706,6 +746,14 @@ const lb=$('lb'),lbImg=$('lb-img');let lbFrom=null;
 const closeLb=()=>{lb.hidden=true;kick();if(sheet.hidden){document.body.classList.remove('locked');bg(false)}lbFrom&&lbFrom.focus()};
 document.addEventListener('click',e=>{const t=e.target.closest('.thumb');if(!t)return;lbFrom=t;lbImg.src=t.dataset.full;lbImg.alt=t.dataset.alt;lb.hidden=false;document.body.classList.add('locked');bg(true);$('lb-close').focus()});
 lb.addEventListener('click',e=>{if(e.target!==lbImg)closeLb()});
+
+/* résumé viewer */
+const rv=$('rv');let rvFrom=null;
+const openRv=from=>{rvFrom=from;rv.hidden=false;rv.scrollTop=0;document.body.classList.add('locked');bg(true);$('rv-close').focus()};
+const closeRv=()=>{rv.hidden=true;if(sheet.hidden){document.body.classList.remove('locked');bg(false)}kick();rvFrom&&rvFrom.focus()};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-resume]');if(!a)return;e.preventDefault();openRv(a)});
+$('rv-close').addEventListener('click',closeRv);
+rv.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();closeRv()}else if(e.key==='Tab'){const f=[...rv.querySelectorAll('a[href],button')],a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 
 /* photo appears once photo.jpg exists */
 const img=new Image();img.onload=()=>{const a=$('avatar');a.textContent='';img.alt='';a.appendChild(img)};img.src='photo.jpg';
@@ -780,7 +828,7 @@ const draw=t=>{
 const ambient=()=>!still2()&&!weak;
 const frame=t=>{
   raf=0;
-  if(document.hidden||!sheet.hidden||!lb.hidden)return;
+  if(document.hidden||!sheet.hidden||!lb.hidden||!$('rv').hidden)return;
   let hot=false;const decay=still2()?.86:.955;
   for(let i=0;i<heat.length;i++){if(heat[i]>.002){heat[i]*=decay;hot=true}else heat[i]=0}
   if(hot||t-lastT>=40||!lastT){draw(t);lastT=t}
