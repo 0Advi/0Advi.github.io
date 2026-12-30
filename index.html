@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Kumar Singh</title>
+<meta name="claude:search" content="A personal portfolio website for a computer science student who builds LLM agents, machine learning models and secure backend services. Visitors read featured projects with results, work experience, a conference paper, skills and contact links. It has a deep navy background with a glowing field of coloured cells, bold rounded type and bright cyan, yellow and red accents. Also known as a developer portfolio, personal homepage or online CV.">
+<meta name="description" content="Aditya Kumar Singh: final-year Computer Science (AI) student building LLM agents, ML models and secure, reliable backend services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111d45;--line:#25336a;--ink:#eef1fb;--mute:#a9b3d6;--blue:#3b4fd8;--cyan:#4fc1c6;--yel:#f7e463;--red:#e8452c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:6px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(11,20,51,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{font:800 19px "Red Hat Display",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand b{color:var(--yel)}
+.links{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+.links a:hover{color:var(--ink);background:var(--bg2)}
+
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;border-bottom:1px solid var(--line)}
+#field{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(11,20,51,.92) 38%,rgba(11,20,51,.35) 70%,rgba(11,20,51,.1) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;padding-block:clamp(72px,12vh,140px) clamp(48px,8vh,88px);width:100%}
+.hero-in{max-width:640px}
+.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--bg);font:800 24px "Red Hat Display",sans-serif;margin-bottom:24px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(42px,7vw,76px);font-weight:800;letter-spacing:-.01em}
+.role{font:700 clamp(19px,2.4vw,24px) "Red Hat Display",sans-serif;color:var(--cyan);margin-top:14px}
+.lede{color:var(--mute);font-size:17.5px;margin-top:16px;max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:rgba(17,29,69,.7)}
+.btn:hover{border-color:var(--cyan)}
+.btn.pri{background:var(--yel);border-color:var(--yel);color:var(--bg)}
+.btn.pri:hover{background:#fff07f}
+.btn svg{width:18px;height:18px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;color:var(--mute);font-size:14.5px}
+
+/* figures band */
+.figs{background:var(--blue)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.fig{padding:30px 22px 30px 0;border-inline-end:1px solid rgba(255,255,255,.2)}
+.fig+.fig{padding-inline-start:22px}
+.fig:last-child{border:0}
+.fig strong{display:block;font:800 clamp(30px,3.6vw,42px)/1 "Red Hat Display",sans-serif;color:#fff}
+.fig span{display:block;margin-top:10px;font-size:14.5px;color:#dfe4ff;line-height:1.45}
+@media(max-width:820px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{border:0!important;padding:22px 12px 22px 0!important}}
+
+/* sections */
+section{padding-block:clamp(64px,10vw,112px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:36px}
+.head p{color:var(--mute);max-width:52ch}
+
+/* experience */
+.jobs{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 32px;padding:28px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--mute);font-size:15px}
+.job .org{color:var(--cyan);font-weight:600;margin-top:4px}
+.job ul{margin:14px 0 0;padding-inline-start:20px;color:#d6dcf2}
+.job li{margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg2);color:var(--mute);border:1px solid var(--line)}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+
+/* featured projects */
+#projects{background:var(--bg2)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px;overflow:hidden}
+.card .k{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:14px}
+.card h3{margin-top:14px;font-size:23px}
+.card .sub{color:var(--cyan);font-weight:600;margin-top:6px}
+.card p.d{color:#d6dcf2;margin-top:12px}
+.res{display:flex;gap:16px;align-items:center;margin-top:20px;padding:16px;border-radius:12px;background:var(--bg2)}
+.res strong{font:800 30px/1 "Red Hat Display",sans-serif;flex:none}
+.res span{font-size:14.5px;color:#d6dcf2;line-height:1.4}
+.card .bar{height:8px;border-radius:4px;background:#1d2a5c;margin-top:10px;overflow:hidden}
+.card .bar i{display:block;height:100%;border-radius:4px}
+.card .foot{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.card .foot a{font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card .foot a:hover{text-decoration:underline}
+.status{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(247,228,99,.14);color:var(--yel)}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}}
+
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.mini{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.mini h3{font-size:18px}
+.mini .k{color:var(--mute);font-size:13.5px;margin-top:4px}
+.mini p{color:#d6dcf2;font-size:15px;margin-top:10px}
+.mini a{margin-top:auto;padding-top:12px;font-weight:600;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.sub-h{font:700 22px "Red Hat Display",sans-serif;margin-top:48px}
+@media(max-width:960px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.more{grid-template-columns:minmax(0,1fr)}}
+
+/* research */
+.paper{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,40px);background:linear-gradient(135deg,var(--bg2),var(--bg))}
+.paper .venue{color:var(--yel);font-weight:600}
+.paper h3{font-size:clamp(22px,2.6vw,28px);margin-top:10px;line-height:1.2}
+.paper p{color:#d6dcf2;margin-top:14px}
+.rec{display:grid;gap:14px}
+.rec .row{display:grid;grid-template-columns:140px minmax(0,1fr) 46px;gap:12px;align-items:center;font-size:14.5px;color:var(--mute)}
+.rec .track{height:26px;background:#1d2a5c;border-radius:6px;overflow:hidden}
+.rec .track i{display:block;height:100%;border-radius:6px}
+.rec b{color:var(--ink);font:800 18px "Red Hat Display",sans-serif;text-align:end}
+@media(max-width:820px){.paper{grid-template-columns:minmax(0,1fr)}.rec .row{grid-template-columns:110px minmax(0,1fr) 42px}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.skills h3{font-size:17px;color:var(--cyan);margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{padding:7px 12px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);font-size:15px}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}}
+
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+.edu .k{color:var(--mute)}
+
+/* contact */
+#contact{background:var(--yel);color:var(--bg)}
+#contact h2{font-size:clamp(34px,5.4vw,58px)}
+#contact p{max-width:52ch;margin-top:16px;font-size:18px}
+#contact .cta .btn{background:var(--bg);border-color:var(--bg);color:#fff}
+#contact .cta .btn.alt{background:transparent;color:var(--bg)}
+#contact .mail{margin-top:20px;font-weight:600;overflow-wrap:anywhere}
+#copied{margin-inline-start:8px;font-weight:600}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Aditya<b>.</b></a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-in">
+      <div class="avatar" id="avatar" aria-hidden="true">AKS</div>
+      <h1>Aditya Kumar Singh</h1>
+      <p class="role">I build LLM agents, ML models and backend services that are safe to run.</p>
+      <p class="lede">Final-year Computer Science (AI) student at Manipal Institute of Technology, Bengaluru. Co-founder of a workflow SaaS with a live customer, and presenter at IEEE INDICON 2026. My strength is DevSecOps: making systems tested, secure and observable from the first commit.</p>
+      <div class="cta">
+        <a class="btn pri" href="#projects">See my work</a>
+        <a class="btn" id="resume" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        <a class="btn" href="https://github.com/0Advi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/aditya-kumar-singh-6b6895286" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
+      </div>
+      <div class="meta"><span>Bengaluru, India</span><span>Graduating July 2027</span><span>Open to internships from January 2027</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="figs" aria-label="Results at a glance">
+  <div class="wrap">
+    <div class="fig"><strong>58 / 60</strong><span>planted misquotes caught by my research agents</span></div>
+    <div class="fig"><strong>0 / 92</strong><span>refunds duplicated across 104 forced crashes</span></div>
+    <div class="fig"><strong>0.73</strong><span>AUROC predicting detector misses in unseen weather</span></div>
+    <div class="fig"><strong>0.50 → 0.87</strong><span>recall gain in my IEEE INDICON paper</span></div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="head">
+      <h2>Experience</h2>
+      <p>Production work on a live multi-tenant product, plus an earlier reliability internship.</p>
+    </div>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="head">
+      <h2>Selected projects</h2>
+      <p>Each number below comes from the project's own tests or evaluation.</p>
+    </div>
+    <div class="feat" id="feat"></div>
+    <h3 class="sub-h">More projects</h3>
+    <div class="more" id="more"></div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="head">
+      <h2>Research</h2>
+      <p>Simpler models, set up carefully, can beat complex ones on imbalanced medical data.</p>
+    </div>
+    <div class="paper">
+      <div>
+        <div class="venue">IEEE INDICON 2026, Chennai · Presented December 2026</div>
+        <h3>Calibration and Threshold Optimization Outperform Architectural Complexity in Class-Imbalanced Diabetes Risk Prediction</h3>
+        <p>On the Pima dataset, class weighting, isotonic calibration and a tuned decision threshold raised recall from 0.50 to 0.87 against default logistic regression, at a similar AUC (0.817 vs 0.814). SHAP explains each prediction. Proceedings publication is forthcoming.</p>
+        <div class="tags"><span>XGBoost</span><span>LightGBM</span><span>Isotonic calibration</span><span>SHAP</span></div>
+      </div>
+      <div class="rec" role="img" aria-label="Recall: default logistic regression 0.50, calibrated and thresholded model 0.87">
+        <div class="row"><span>Default model</span><div class="track"><i style="width:50%;background:var(--blue)"></i></div><b>0.50</b></div>
+        <div class="row"><span>Calibrated + tuned</span><div class="track"><i style="width:87%;background:var(--yel)"></i></div><b>0.87</b></div>
+        <div class="row"><span>AUC, both</span><div class="track"><i style="width:81.5%;background:var(--cyan)"></i></div><b>0.81</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head"><h2>Skills</h2></div>
+    <div class="skills" id="skills-grid"></div>
+    <div class="edu">
+      <div>
+        <h3>Manipal Institute of Technology, Bengaluru</h3>
+        <p class="k">B.Tech, Computer Science (AI) · Minor in Computer Vision</p>
+      </div>
+      <p class="k">Expected July 2027</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's build something reliable.</h2>
+    <p>I'm looking for software, ML and DevSecOps internships starting January 2027. The quickest way to reach me is email.</p>
+    <div class="cta">
+      <a class="btn" id="mailto" href="mailto:adityakursingh2005@gmail.com">Email me</a>
+      <button class="btn alt" id="copy" type="button">Copy email</button><span id="copied" aria-live="polite"></span>
+    </div>
+    <p class="mail">adityakursingh2005@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Aditya Kumar Singh</span>
+    <span>Built with plain HTML, CSS and JavaScript</span>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GH='https://github.com/0Advi';
+
+const jobs=[
+  {title:'Co-founder and Developer',org:'RetailExpansion (Z-Matrix platform)',when:'May 2026 – Present',
+   note:'Multi-tenant workflow SaaS that runs new retail store openings, live with Blue Tokai.',
+   pts:[
+    'Built signed webhook delivery with a transactional outbox: concurrent workers, jittered retries, HMAC signing with secret rotation and SSRF protection.',
+    'Hardened the live app: rate limiting on the real client IP, magic-byte upload checks, shorter token refresh windows and a content security policy.',
+    'Added Playwright end-to-end tests per role, two-client isolation tests and OpenAPI drift checks to CI, with production releases gated by review.',
+    'Built dashboard health checks that flag a stalled workflow engine or client database within 60 seconds, and an evaluation harness for the LLM agent that configures client workflows.'],
+   tags:['FastAPI','PostgreSQL','React','Railway','Vercel','GitHub Actions','Playwright']},
+  {title:'Website Reliability Engineering Intern',org:'Muskurahat Foundation',when:'6-month internship',
+   note:'',
+   pts:['Supported the availability, performance and security of the foundation\'s website.'],
+   tags:['Monitoring','Web reliability']}
+];
+
+const feat=[
+  {name:'Deep Research Team',sub:'Multi-agent research with verified citations',when:'Dec 2026',
+   d:'LLM agents research a question on the web, then check every statement in the report against an exact source quote. Runs on a local 4B model.',
+   big:'58/60',bigc:'var(--yel)',res:'planted misquotes caught, while 23 of 24 fair statements passed. 509 tests, 92% server coverage.',pct:96.7,
+   tags:['LangGraph','FastAPI','Ollama','RAG','MCP','Docker'],link:GH+'/deep-research-team',demo:'https://0advi.github.io/deep-research-team/'},
+  {name:'Undotrail',sub:'Safety gateway for AI agent actions',when:'Dec 2026',status:'v0.1 alpha',
+   d:'Stops an agent\'s retried tool calls from running twice, logs every change and supports undo, so agents can act on real systems safely.',
+   big:'0/92',bigc:'var(--cyan)',res:'refunds duplicated or lost across 104 forced crashes. Without the gateway, 20 of 49 were paid twice.',pct:100,
+   tags:['Python','MCP','asyncio','SQLite','Crash recovery'],link:GH+'/undotrail'},
+  {name:'Introspective Perception',sub:'Failure prediction for self-driving vision',when:'Oct 2026',status:'In progress',
+   d:'A GRU watches a YOLOv8 detector and predicts when it is about to miss a braking hazard in fog, rain, glare or night, so the car can slow down in time.',
+   big:'0.73',bigc:'var(--yel)',res:'AUROC on held-out weather vs 0.67 for the confidence baseline, at 4.4 ms per frame on CPU. Trained on 51,738 simulated frames.',pct:73,
+   tags:['PyTorch','YOLOv8','GRU','MetaDrive','WebSocket'],link:GH+'/introspective-perception'},
+  {name:'Faultline',sub:'AI chaos engineering lab',when:'Oct 2026',status:'Repo owner, 4-person team',
+   d:'Three LangGraph agents plan, run and explain fault experiments on a 25-service demo shop, with a kill switch and automatic restore on every fault.',
+   big:'20',bigc:'var(--red)',res:'auto-reverting fault scenarios, with impact measured on 10 customer paths from traces, metrics and logs.',pct:80,
+   tags:['LangGraph','Docker Compose','OpenTelemetry','Prometheus','Jaeger'],link:GH+'/faultline'}
+];
+
+const more=[
+  {name:'SkyWay',k:'Flight reservation system · Flask, SQLAlchemy',d:'Fixed a double-booking race with one atomic seat update: in a test of 10 concurrent requests for the last seat, exactly one succeeded.',link:GH+'/skyway-flight-reservation'},
+  {name:'BioVeritas',k:'Medical text credibility checker · scikit-learn, NLI',d:'Scores how health articles are written and checks claims against PubMed. A sealed test exposed a domain gap that cross-validation hid.',link:GH+'/BioVeritas'},
+  {name:'Food portion estimation',k:'Computer vision · PyTorch, RGB-D',d:'Estimates mass and calories from one overhead photo. Mass error of 16.8%, below Google\'s published 18.9% baseline on Nutrition5k.',link:'https://github.com/foodportion4-boop/foodportionestimation'},
+  {name:'PhishGuard',k:'Phishing domain detection · scikit-learn, SHAP',d:'Random forest on URL and domain features from 35,521 domains: 96.8% precision at a 1.27% false positive rate on held-out data.',link:''},
+  {name:'Intern Radar',k:'Job search automation · Python, LLMs',d:'Sweeps company job boards, triages roles with a cheap LLM under a privacy guard, and drafts emails that a human always sends.',link:GH+'/intern-radar'}
+];
+
+const skills=[
+  {h:'AI and ML',l:['LLM agents','LangGraph','RAG','MCP','LLM evaluation','PyTorch','scikit-learn','XGBoost','Computer vision']},
+  {h:'Backend',l:['Python','FastAPI','REST APIs','SQL','PostgreSQL','Flask']},
+  {h:'DevSecOps',l:['Docker','CI/CD','GitHub Actions','Playwright','OpenTelemetry','Linux','Git']},
+  {h:'Practices',l:['Threat-aware design','Observability','Idempotency','Calibration','Testing']}
+];
+
+document.getElementById('jobs').innerHTML=jobs.map(j=>`
+  <article class="job">
+    <div><div class="when">${esc(j.when)}</div></div>
+    <div>
+      <h3>${esc(j.title)}</h3>
+      <div class="org">${esc(j.org)}</div>
+      ${j.note?`<p style="color:var(--mute);margin-top:6px">${esc(j.note)}</p>`:''}
+      <ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+      <div class="tags">${j.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+    </div>
+  </article>`).join('');
+
+document.getElementById('feat').innerHTML=feat.map(p=>`
+  <article class="card">
+    <div class="k"><span>${esc(p.when)}</span>${p.status?`<span class="status">${esc(p.status)}</span>`:''}</div>
+    <h3>${esc(p.name)}</h3>
+    <div class="sub">${esc(p.sub)}</div>
+    <p class="d">${esc(p.d)}</p>
+    <div class="res"><strong style="color:${p.bigc}">${esc(p.big)}</strong><span>${esc(p.res)}</span></div>
+    <div class="bar" aria-hidden="true"><i style="width:${p.pct}%;background:${p.bigc}"></i></div>
+    <div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+    <div class="foot"><a href="${esc(p.link)}" target="_blank" rel="noopener">View on GitHub →</a>${p.demo?`<a href="${esc(p.demo)}" target="_blank" rel="noopener">Live demo →</a>`:''}</div>
+  </article>`).join('');
+
+document.getElementById('more').innerHTML=more.map(p=>`
+  <article class="mini">
+    <h3>${esc(p.name)}</h3>
+    <div class="k">${esc(p.k)}</div>
+    <p>${esc(p.d)}</p>
+    ${p.link?`<a href="${esc(p.link)}" target="_blank" rel="noopener">View on GitHub →</a>`:`<span class="k" style="margin-top:auto;padding-top:12px">Private repository</span>`}
+  </article>`).join('');
+
+document.getElementById('skills-grid').innerHTML=skills.map(s=>`
+  <div><h3>${esc(s.h)}</h3><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+// hide the resume button until resume.pdf is added next to this page
+const rb=document.getElementById('resume');
+fetch('resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)rb.hidden=true}).catch(()=>{rb.hidden=true});
+
+// show photo.jpg in the avatar circle once it exists
+const img=new Image();
+img.onload=()=>{const a=document.getElementById('avatar');a.textContent='';img.alt='';a.appendChild(img)};
+img.src='photo.jpg';
+
+// copy email
+const cp=document.getElementById('copy'),out=document.getElementById('copied');
+cp.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('adityakursingh2005@gmail.com');out.textContent='Copied'}
+  catch(e){out.textContent='Select the address below to copy it'}
+  setTimeout(()=>out.textContent='',2500);
+});
+
+// hero picture: a living field of coloured cells, like a heat map of a running system
+const cv=document.getElementById('field'),cx=cv.getContext('2d');
+const stops=[[59,79,216],[79,193,198],[247,228,99],[232,69,44]];
+const col=t=>{t=Math.max(0,Math.min(.999,t))*3;const i=Math.floor(t),f=t-i,a=stops[i],b=stops[i+1];return`rgb(${a.map((v,k)=>Math.round(v+(b[k]-v)*f)).join(',')})`};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,S=26,dpr=1;
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);S=W<600?20:26};
+const draw=t=>{
+  cx.fillStyle='#0b1433';cx.fillRect(0,0,W,H);
+  const g=3,cols=Math.ceil(W/S),rows=Math.ceil(H/S);
+  for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
+    const nx=x/cols,ny=y/rows;
+    let v=.5+.28*Math.sin(nx*7+t*.0004)+.22*Math.sin(ny*5-t*.0003+nx*3)+.18*Math.sin((nx+ny)*11+t*.0006);
+    v=v*(.35+.85*nx);
+    const hot=((x*73856093)^(y*19349663))%97===0;
+    cx.fillStyle=col(hot?.95:v*.9);
+    cx.globalAlpha=hot?.95:.18+.62*Math.max(0,Math.min(1,v));
+    cx.fillRect(x*S,y*S,S-g,S-g);
+  }
+  cx.globalAlpha=1;
+};
+const loop=t=>{draw(t);if(!still)rf=requestAnimationFrame(loop)};
+let rf=0;
+const ro=new ResizeObserver(()=>{size();if(still)draw(0)});ro.observe(cv);
+size();
+if(still)draw(0);else rf=requestAnimationFrame(loop);
+const io=new IntersectionObserver(e=>{if(still)return;if(e[0].isIntersecting){if(!rf)rf=requestAnimationFrame(loop)}else{cancelAnimationFrame(rf);rf=0}});io.observe(cv);
+}
+</script>
+</body>
+</html>
