@@ -3,120 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aditya Kumar Singh</title>
-<meta name="claude:search" content="A personal portfolio website for a computer science student who builds LLM agents, machine learning models and secure backend services. Visitors read featured projects with results, work experience, a conference paper, skills and contact links. It has a deep navy background with a glowing field of coloured cells, bold rounded type and bright cyan, yellow and red accents. Also known as a developer portfolio, personal homepage or online CV.">
+<title>Aditya Kumar Singh: Software, ML and DevSecOps</title>
+<meta name="claude:search" content="A personal portfolio website for a computer science student who builds LLM agents, machine learning models and secure backend services. Visitors move the pointer over a glowing grid of cells that lights up behind it, open project cards that expand to fill the page with a deep dive, and browse a conference paper certificate and course certificates. Deep navy with cyan, yellow and red accents. Also known as a developer portfolio, personal homepage or online CV.">
 <meta name="description" content="Aditya Kumar Singh: final-year Computer Science (AI) student building LLM agents, ML models and secure, reliable backend services.">
+<meta name="theme-color" content="#0b1433">
+<link rel="canonical" href="https://0advi.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1433'/%3E%3Crect x='10' y='10' width='20' height='20' rx='3' fill='%23f7e463'/%3E%3Crect x='34' y='10' width='20' height='20' rx='3' fill='%234fc1c6'/%3E%3Crect x='10' y='34' width='20' height='20' rx='3' fill='%233b4fd8'/%3E%3Crect x='34' y='34' width='20' height='20' rx='3' fill='%23e8452c'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://0advi.github.io/">
+<meta property="og:title" content="Aditya Kumar Singh: Software, ML and DevSecOps">
+<meta property="og:description" content="Final-year B.Tech (Honours) CS (AI) student building LLM agents, ML models and secure backend services. Open to internships from January 2027.">
+<meta property="og:image" content="https://0advi.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b1433;--bg2:#111d45;--line:#25336a;--ink:#eef1fb;--mute:#a9b3d6;--blue:#3b4fd8;--cyan:#4fc1c6;--yel:#f7e463;--red:#e8452c}
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111d45;--panel:rgba(14,24,60,.94);--line:#25336a;--ink:#eef1fb;--soft:#d6dcf2;--mute:#a9b3d6;--blue:#3b4fd8;--cyan:#4fc1c6;--yel:#f7e463;--red:#e8452c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
-h2{font-size:clamp(30px,4.4vw,44px);font-weight:800}
+body.locked{overflow:hidden}
+h1,h2,h3,h4{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:800}
 h3{font-size:20px;font-weight:700}
-a{color:var(--cyan)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:6px}
 p{margin:0}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:8px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-.scroll{overflow-x:auto}
+main,nav,footer{position:relative;z-index:1}
+
+/* the reactive background */
+#field{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block;pointer-events:none}
 
 /* nav */
-nav{position:sticky;top:0;z-index:5;background:rgba(11,20,51,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,20,51,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .brand{font:800 19px "Red Hat Display",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand b{color:var(--yel)}
-.links{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
-.links a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+.links{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--mute);text-decoration:none;padding:10px 11px;border-radius:8px;font-weight:500}
 .links a:hover{color:var(--ink);background:var(--bg2)}
+.calm{flex:none;min-height:40px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--mute);font:500 14px "Red Hat Text",sans-serif;cursor:pointer}
+.calm:hover{color:var(--ink);border-color:var(--cyan)}
+.calm[aria-pressed=true]{color:var(--yel);border-color:var(--yel)}
+@media(max-width:760px){.links{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.calm{font-size:0;width:40px;padding:0}.calm::before{content:"❚❚";font-size:12px}.calm[aria-pressed=true]::before{content:"▶"}}
 
 /* hero */
-.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;border-bottom:1px solid var(--line)}
-#field{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(11,20,51,.92) 38%,rgba(11,20,51,.35) 70%,rgba(11,20,51,.1) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;padding-block:clamp(72px,12vh,140px) clamp(48px,8vh,88px);width:100%}
-.hero-in{max-width:640px}
-.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--bg);font:800 24px "Red Hat Display",sans-serif;margin-bottom:24px;overflow:hidden}
+.hero{display:grid;align-items:center}
+.hero .wrap{padding-block:clamp(32px,6vh,72px);width:100%}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(79,193,198,.16);color:var(--cyan);font-weight:600;font-size:14.5px;margin-bottom:16px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(79,193,198,.25)}
+.icb{width:46px;padding:0;justify-content:center}
+.avrow{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-in{max-width:700px;padding:clamp(20px,3vw,34px);border-radius:24px;background:linear-gradient(120deg,rgba(11,20,51,.93),rgba(11,20,51,.84))}
+.avatar{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--bg);font:800 22px "Red Hat Display",sans-serif;overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
-.hero h1{font-size:clamp(42px,7vw,76px);font-weight:800;letter-spacing:-.01em}
-.role{font:700 clamp(19px,2.4vw,24px) "Red Hat Display",sans-serif;color:var(--cyan);margin-top:14px}
-.lede{color:var(--mute);font-size:17.5px;margin-top:16px;max-width:56ch}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:rgba(17,29,69,.7)}
+.hero h1{font-size:clamp(42px,7vw,78px);font-weight:800;letter-spacing:-.01em}
+.role{font:700 clamp(19px,2.4vw,24px)/1.3 "Red Hat Display",sans-serif;color:var(--cyan);margin-top:14px}
+.lede{color:var(--soft);font-size:17.5px;margin-top:16px;max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 16px "Red Hat Text",sans-serif;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:rgba(17,29,69,.8);cursor:pointer}
 .btn:hover{border-color:var(--cyan)}
 .btn.pri{background:var(--yel);border-color:var(--yel);color:var(--bg)}
-.btn.pri:hover{background:#fff07f}
 .btn svg{width:18px;height:18px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;color:var(--mute);font-size:14.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;color:var(--mute);font-size:14.5px}
+.hint{margin-top:18px;font-size:13.5px;color:var(--mute)}
 
-/* figures band */
+/* figures */
 .figs{background:var(--blue)}
-.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
-.fig{padding:30px 22px 30px 0;border-inline-end:1px solid rgba(255,255,255,.2)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fig{padding:30px 22px 30px 0;border-inline-end:1px solid rgba(255,255,255,.22)}
 .fig+.fig{padding-inline-start:22px}
 .fig:last-child{border:0}
 .fig strong{display:block;font:800 clamp(30px,3.6vw,42px)/1 "Red Hat Display",sans-serif;color:#fff}
-.fig span{display:block;margin-top:10px;font-size:14.5px;color:#dfe4ff;line-height:1.45}
+.fig span{display:block;margin-top:10px;font-size:14.5px;color:#e3e7ff;line-height:1.45}
 @media(max-width:820px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{border:0!important;padding:22px 12px 22px 0!important}}
 
-/* sections */
 section{padding-block:clamp(64px,10vw,112px)}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:36px}
-.head p{color:var(--mute);max-width:52ch}
+.band{background:rgba(11,20,51,.82)}
+.band2{background:rgba(17,29,69,.78)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:34px}
+.head p{color:var(--mute);max-width:54ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:rgba(17,29,69,.9);color:var(--mute);border:1px solid var(--line)}
+
+/* spotlight that follows the pointer on cards */
+.spot{position:relative;isolation:isolate}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;opacity:0;transition:opacity .25s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(79,193,198,.18),transparent 60%)}
+.spot:hover::before{opacity:1}
 
 /* experience */
-.jobs{display:grid;gap:18px}
 .job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 32px;padding:28px 0;border-top:1px solid var(--line)}
 .job .when{color:var(--mute);font-size:15px}
 .job .org{color:var(--cyan);font-weight:600;margin-top:4px}
-.job ul{margin:14px 0 0;padding-inline-start:20px;color:#d6dcf2}
+.job ul{margin:14px 0 0;padding-inline-start:20px;color:var(--soft)}
 .job li{margin-top:6px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg2);color:var(--mute);border:1px solid var(--line)}
 @media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
 
-/* featured projects */
-#projects{background:var(--bg2)}
-.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.card{position:relative;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px;overflow:hidden}
-.card .k{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:14px}
-.card h3{margin-top:14px;font-size:23px}
-.card .sub{color:var(--cyan);font-weight:600;margin-top:6px}
-.card p.d{color:#d6dcf2;margin-top:12px}
-.res{display:flex;gap:16px;align-items:center;margin-top:20px;padding:16px;border-radius:12px;background:var(--bg2)}
-.res strong{font:800 30px/1 "Red Hat Display",sans-serif;flex:none}
-.res span{font-size:14.5px;color:#d6dcf2;line-height:1.4}
-.card .bar{height:8px;border-radius:4px;background:#1d2a5c;margin-top:10px;overflow:hidden}
-.card .bar i{display:block;height:100%;border-radius:4px}
-.card .foot{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
-.card .foot a{font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.card .foot a:hover{text-decoration:underline}
-.status{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(247,228,99,.14);color:var(--yel)}
-@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}}
+/* project cards */
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.card{grid-column:span 4;display:flex;flex-direction:column;text-align:start;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;color:var(--ink);font:inherit;cursor:pointer;transition:transform .25s ease,border-color .25s;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.card.big{grid-column:span 6;padding:26px}
+.card:hover{border-color:var(--cyan)}
+.card .k{display:flex;justify-content:space-between;gap:10px;color:var(--mute);font-size:13.5px}
+.card .ttl{display:block;margin-top:12px;font:700 21px/1.1 "Red Hat Display",sans-serif}
+.card.big .ttl{font-size:25px}
+.card .sub,.card .d,.card .stat,.card .open{display:block}.card .stat,.card .open{display:flex}
+.card .sub{color:var(--cyan);font-weight:600;margin-top:5px;font-size:15px}
+.card .d{color:var(--soft);margin-top:10px;font-size:15.5px}
+.stat{display:flex;gap:14px;align-items:center;margin-top:16px;padding:14px;border-radius:12px;background:rgba(17,29,69,.9)}
+.stat strong{font:800 28px/1 "Red Hat Display",sans-serif;flex:none}
+.stat span{font-size:14px;color:var(--soft);line-height:1.4}
+.open{margin-top:auto;padding-top:16px;font-weight:600;color:var(--yel);display:flex;align-items:center;gap:6px}
+.badge{font-size:12.5px;padding:3px 10px;border-radius:999px;background:rgba(247,228,99,.14);color:var(--yel);white-space:nowrap}
+@media(min-width:981px){.card:not(.big):last-child:nth-child(3n+2){grid-column:span 12}}
+.stat{flex-wrap:wrap}.stat span{flex:1 1 150px}
+@media(max-width:980px){.card,.card.big{grid-column:span 6}}
+@media(max-width:640px){.card,.card.big{grid-column:span 12}.card:not(.big) .d{display:none}}
+@media(max-width:420px){.fig strong{font-size:26px}}
 
-.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
-.mini{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
-.mini h3{font-size:18px}
-.mini .k{color:var(--mute);font-size:13.5px;margin-top:4px}
-.mini p{color:#d6dcf2;font-size:15px;margin-top:10px}
-.mini a{margin-top:auto;padding-top:12px;font-weight:600;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
-.sub-h{font:700 22px "Red Hat Display",sans-serif;margin-top:48px}
-@media(max-width:960px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.more{grid-template-columns:minmax(0,1fr)}}
+/* expanded project */
+#sheet{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;clip-path:inset(var(--ct,0) var(--cr,0) var(--cb,0) var(--cl,0) round var(--cr2,0px));transition:clip-path .45s cubic-bezier(.2,.8,.2,1)}
+#sheet[hidden]{display:none}
+#sheet .bar{position:sticky;top:0;z-index:2;background:rgba(11,20,51,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+#sheet .bar .wrap{display:flex;align-items:center;gap:12px;height:64px}
+#sheet .bar .t{font:700 17px "Red Hat Display",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sheet .bar .nav{margin-inline-start:auto;display:flex;gap:8px}
+.ic{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:20px;line-height:1}
+.ic:hover{border-color:var(--cyan)}
+.dv{padding-block:40px 90px}
+.dv .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 48px;align-items:end;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.dv h2{font-size:clamp(34px,5.4vw,60px)}
+.dv .sub{color:var(--cyan);font:700 clamp(18px,2.2vw,22px)/1.3 "Red Hat Display",sans-serif;margin-top:12px}
+.dv .facts{display:grid;gap:10px;font-size:15px}
+.dv .facts div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;color:var(--soft)}
+.dv .facts b{color:var(--mute);font-weight:500}
+.dv .links2{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:30px}
+.num{padding:20px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+.num strong{display:block;font:800 clamp(28px,3.4vw,40px)/1 "Red Hat Display",sans-serif}
+.num span{display:block;margin-top:8px;font-size:14.5px;color:var(--soft);line-height:1.45}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px 56px;margin-top:44px}
+.blk+.blk{margin-top:36px}
+.blk h3{font-size:22px;margin-bottom:12px}
+.blk p{color:var(--soft)}
+.blk ol,.blk ul{margin:0;padding-inline-start:22px;color:var(--soft)}
+.blk li{margin-top:8px}
+.blk li::marker{color:var(--cyan);font-weight:700}
+.learn{padding:26px;border-radius:18px;background:linear-gradient(160deg,rgba(59,79,216,.35),rgba(17,29,69,.9));border:1px solid var(--line)}
+.learn h3{color:var(--yel)}
+.learn+.learn{margin-top:18px}
+.strengths{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important}
+.strengths li{margin:0;padding:8px 14px;border-radius:999px;background:var(--yel);color:var(--bg);font-weight:600;font-size:14.5px}
+.next{margin-top:56px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.dv .top,.cols{grid-template-columns:minmax(0,1fr)}}
 
-/* research */
-.paper{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,40px);background:linear-gradient(135deg,var(--bg2),var(--bg))}
+/* research + certificates */
+.paper{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,40px);background:var(--panel)}
 .paper .venue{color:var(--yel);font-weight:600}
 .paper h3{font-size:clamp(22px,2.6vw,28px);margin-top:10px;line-height:1.2}
-.paper p{color:#d6dcf2;margin-top:14px}
+.paper p{color:var(--soft);margin-top:14px}
 .rec{display:grid;gap:14px}
 .rec .row{display:grid;grid-template-columns:140px minmax(0,1fr) 46px;gap:12px;align-items:center;font-size:14.5px;color:var(--mute)}
 .rec .track{height:26px;background:#1d2a5c;border-radius:6px;overflow:hidden}
 .rec .track i{display:block;height:100%;border-radius:6px}
 .rec b{color:var(--ink);font:800 18px "Red Hat Display",sans-serif;text-align:end}
 @media(max-width:820px){.paper{grid-template-columns:minmax(0,1fr)}.rec .row{grid-template-columns:110px minmax(0,1fr) 42px}}
+
+.ieee{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 40px;align-items:center;padding:clamp(18px,3vw,30px);border-radius:22px;background:var(--panel);border:1px solid var(--line)}
+.thumb{display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);transition:transform .25s}
+.thumb:hover{transform:translateY(-3px)}
+.thumb img{display:block;width:100%;height:auto}
+.ieee .venue{color:var(--yel);font-weight:600}
+.ieee h3{font-size:clamp(22px,2.6vw,30px);margin-top:10px}
+.ieee p{color:var(--soft);margin-top:12px}
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.cert{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px}
+.cert .thumb{box-shadow:none;border-radius:8px}
+.cert h4{font-size:16.5px;margin-top:14px;line-height:1.25}
+.cert .k{color:var(--mute);font-size:14px;margin-top:6px}
+.cert a{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+@media(max-width:980px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.ieee{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.certs{grid-template-columns:minmax(0,1fr)}}
+
+#lb{position:fixed;inset:0;z-index:30;background:rgba(5,10,28,.92);display:grid;place-items:center;padding:20px}
+#lb[hidden]{display:none}
+#lb img{max-width:min(1200px,100%);max-height:86vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lb .ic{position:absolute;top:16px;right:16px}
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
@@ -125,24 +202,24 @@ section{padding-block:clamp(64px,10vw,112px)}
 .skills li{padding:7px 12px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);font-size:15px}
 @media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}}
-
 .edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
 .edu .k{color:var(--mute)}
 
-/* contact */
 #contact{background:var(--yel);color:var(--bg)}
+#contact :focus-visible{outline-color:var(--bg)}
 #contact h2{font-size:clamp(34px,5.4vw,58px)}
 #contact p{max-width:52ch;margin-top:16px;font-size:18px}
-#contact .cta .btn{background:var(--bg);border-color:var(--bg);color:#fff}
-#contact .cta .btn.alt{background:transparent;color:var(--bg)}
+#contact .btn{background:var(--bg);border-color:var(--bg);color:#fff}
+#contact .btn.alt{background:transparent;color:var(--bg)}
 #contact .mail{margin-top:20px;font-weight:600;overflow-wrap:anywhere}
-#copied{margin-inline-start:8px;font-weight:600}
-footer{padding:28px 0;color:var(--mute);font-size:14px}
+#copied{align-self:center;font-weight:600}
+footer{padding:28px 0;color:var(--mute);font-size:14px;background:var(--bg)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sheet{transition:none}.card,.thumb{transition:none}}
 </style>
 </head>
 <body>
+<canvas id="field" aria-hidden="true"></canvas>
 
 <nav aria-label="Main">
   <div class="wrap">
@@ -151,92 +228,114 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
       <a href="#research">Research</a>
+      <a href="#certificates">Certificates</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
     </div>
+    <button class="calm" id="calm" type="button" aria-pressed="false" title="Pause the moving background">Pause background</button>
   </div>
 </nav>
 
+<main>
 <header class="hero" id="top">
-  <canvas id="field" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="hero-in">
-      <div class="avatar" id="avatar" aria-hidden="true">AKS</div>
-      <h1>Aditya Kumar Singh</h1>
+      <div class="pill"><i aria-hidden="true"></i>Open to internships from January 2027</div>
+      <div class="avrow"><div class="avatar" id="avatar" aria-hidden="true">AKS</div><h1>Aditya Kumar Singh</h1></div>
       <p class="role">I build LLM agents, ML models and backend services that are safe to run.</p>
-      <p class="lede">Final-year Computer Science (AI) student at Manipal Institute of Technology, Bengaluru. Co-founder of a workflow SaaS with a live customer, and presenter at IEEE INDICON 2026. My strength is DevSecOps: making systems tested, secure and observable from the first commit.</p>
+      <p class="lede">Final-year B.Tech (Honours) student in Computer Science (AI) at Manipal Institute of Technology, Bengaluru. Co-founder of a workflow SaaS with a live customer, and presenter at IEEE INDICON 2026. My strength is DevSecOps: making systems tested, secure and observable from the first commit.</p>
       <div class="cta">
-        <a class="btn pri" href="#projects">See my work</a>
-        <a class="btn" id="resume" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
-        <a class="btn" href="https://github.com/0Advi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/aditya-kumar-singh-6b6895286" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
+        <a class="btn pri" href="resume.pdf" target="_blank" rel="noopener">View résumé</a>
+        <a class="btn" href="resume.pdf" download="Aditya_Kumar_Singh_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download</a>
+        <a class="btn" href="#projects">See projects</a>
+        <a class="btn icb" href="https://github.com/0Advi" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+        <a class="btn icb" href="https://www.linkedin.com/in/aditya-kumar-singh-6b6895286" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
       </div>
-      <div class="meta"><span>Bengaluru, India</span><span>Graduating July 2027</span><span>Open to internships from January 2027</span></div>
+      <div class="meta"><span>Bengaluru, India</span><span>Graduating July 2027</span></div>
     </div>
   </div>
 </header>
 
-<div class="figs" aria-label="Results at a glance">
+<section class="figs" aria-label="Results at a glance" style="padding:0">
   <div class="wrap">
-    <div class="fig"><strong>58 / 60</strong><span>planted misquotes caught by my research agents</span></div>
-    <div class="fig"><strong>0 / 92</strong><span>refunds duplicated across 104 forced crashes</span></div>
+    <div class="fig"><strong>58 of 60</strong><span>planted misquotes caught by my research agents</span></div>
+    <div class="fig"><strong>0 of 92</strong><span>refunds paid twice across 104 forced crashes</span></div>
     <div class="fig"><strong>0.73</strong><span>AUROC predicting detector misses in unseen weather</span></div>
     <div class="fig"><strong>0.50 → 0.87</strong><span>recall gain in my IEEE INDICON paper</span></div>
   </div>
-</div>
+</section>
 
-<section id="work">
+<section id="work" class="band">
   <div class="wrap">
     <div class="head">
       <h2>Experience</h2>
       <p>Production work on a live multi-tenant product, plus an earlier reliability internship.</p>
     </div>
-    <div class="jobs" id="jobs"></div>
+    <div id="jobs"></div>
   </div>
 </section>
 
-<section id="projects">
+<section id="projects" class="band">
   <div class="wrap">
     <div class="head">
-      <h2>Selected projects</h2>
-      <p>Each number below comes from the project's own tests or evaluation.</p>
+      <h2>Projects</h2>
+      <p>Open any card for the full story: how it works, what I built, the results, and what I took away from it.</p>
     </div>
-    <div class="feat" id="feat"></div>
-    <h3 class="sub-h">More projects</h3>
-    <div class="more" id="more"></div>
+    <div class="grid" id="cards"></div>
+    <noscript><p>Projects: <a href="https://github.com/0Advi/deep-research-team">Deep Research Team</a>, <a href="https://github.com/0Advi/undotrail">Undotrail</a>, <a href="https://github.com/0Advi/introspective-perception">Introspective Perception</a>, <a href="https://github.com/0Advi/faultline">Faultline</a>, <a href="https://github.com/0Advi/skyway-flight-reservation">SkyWay</a>, <a href="https://github.com/0Advi/BioVeritas">BioVeritas</a>, <a href="https://github.com/0Advi/intern-radar">Intern Radar</a>. More on <a href="https://github.com/0Advi">GitHub</a>.</p></noscript>
   </div>
 </section>
 
-<section id="research">
+<section id="research" class="band">
   <div class="wrap">
     <div class="head">
       <h2>Research</h2>
       <p>Simpler models, set up carefully, can beat complex ones on imbalanced medical data.</p>
     </div>
-    <div class="paper">
+    <div class="paper spot">
       <div>
-        <div class="venue">IEEE INDICON 2026, Chennai · Presented December 2026</div>
+        <div class="venue">IEEE INDICON 2026, Chennai · Presented 18–20 December 2026</div>
         <h3>Calibration and Threshold Optimization Outperform Architectural Complexity in Class-Imbalanced Diabetes Risk Prediction</h3>
-        <p>On the Pima dataset, class weighting, isotonic calibration and a tuned decision threshold raised recall from 0.50 to 0.87 against default logistic regression, at a similar AUC (0.817 vs 0.814). SHAP explains each prediction. Proceedings publication is forthcoming.</p>
+        <p>With Kokila S., Manipal Institute of Technology. On the Pima dataset, class weighting, isotonic calibration and a tuned decision threshold raised recall from 0.50 to 0.87 against default logistic regression, at a similar AUC (0.817 vs 0.814). SHAP explains each prediction. Proceedings publication is forthcoming.</p>
         <div class="tags"><span>XGBoost</span><span>LightGBM</span><span>Isotonic calibration</span><span>SHAP</span></div>
       </div>
-      <div class="rec" role="img" aria-label="Recall: default logistic regression 0.50, calibrated and thresholded model 0.87">
+      <div class="rec" role="img" aria-label="Recall: default logistic regression 0.50, calibrated and thresholded model 0.87; AUC about 0.82 for both">
         <div class="row"><span>Default model</span><div class="track"><i style="width:50%;background:var(--blue)"></i></div><b>0.50</b></div>
         <div class="row"><span>Calibrated + tuned</span><div class="track"><i style="width:87%;background:var(--yel)"></i></div><b>0.87</b></div>
-        <div class="row"><span>AUC, both</span><div class="track"><i style="width:81.5%;background:var(--cyan)"></i></div><b>0.81</b></div>
+        <div class="row"><span>AUC, both</span><div class="track"><i style="width:81.5%;background:var(--cyan)"></i></div><b>≈0.82</b></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="skills" style="background:var(--bg2)">
+<section id="certificates" class="band2">
+  <div class="wrap">
+    <div class="head">
+      <h2>Certificates</h2>
+      <p>Click any certificate to see it full size. Each Coursera certificate links to its public verification page.</p>
+    </div>
+    <div class="ieee spot">
+      <button class="thumb" type="button" data-full="certs/indicon-2026.jpg" data-alt="IEEE INDICON 2026 certificate of paper presentation"><img src="certs/indicon-2026.jpg" alt="IEEE INDICON 2026 certificate of paper presentation awarded to Aditya Singh and Kokila S." loading="lazy" width="1600" height="1132"></button>
+      <div>
+        <div class="venue">Certificate of paper presentation</div>
+        <h3>IEEE INDICON 2026</h3>
+        <p>23rd IEEE India Council International Conference, held at Sri Sairam Engineering College, Chennai, on 18–20 December 2026. IEEE Conference Record #72446.</p>
+        <p>Awarded for presenting “Calibration and Threshold Optimization Outperform Architectural Complexity in Class-Imbalanced Diabetes Risk Prediction”.</p>
+      </div>
+    </div>
+    <div class="certs" id="certs"></div>
+  </div>
+</section>
+
+<section id="skills" class="band">
   <div class="wrap">
     <div class="head"><h2>Skills</h2></div>
     <div class="skills" id="skills-grid"></div>
     <div class="edu">
       <div>
         <h3>Manipal Institute of Technology, Bengaluru</h3>
-        <p class="k">B.Tech, Computer Science (AI) · Minor in Computer Vision</p>
+        <p class="k">B.Tech (Honours), Computer Science (AI) · Minor in Computer Vision</p>
       </div>
       <p class="k">Expected July 2027</p>
     </div>
@@ -248,65 +347,234 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     <h2>Let's build something reliable.</h2>
     <p>I'm looking for software, ML and DevSecOps internships starting January 2027. The quickest way to reach me is email.</p>
     <div class="cta">
-      <a class="btn" id="mailto" href="mailto:adityakursingh2005@gmail.com">Email me</a>
+      <a class="btn" href="mailto:adityakursingh2005@gmail.com">Email me</a>
+      <a class="btn alt" href="resume.pdf" target="_blank" rel="noopener">View résumé</a>
       <button class="btn alt" id="copy" type="button">Copy email</button><span id="copied" aria-live="polite"></span>
     </div>
     <p class="mail">adityakursingh2005@gmail.com</p>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Aditya Kumar Singh</span>
-    <span>Built with plain HTML, CSS and JavaScript</span>
+    <span>Plain HTML, CSS and JavaScript, no framework</span>
   </div>
 </footer>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="bar"><div class="wrap">
+    <span class="t" id="sheet-bar-title"></span>
+    <div class="nav">
+      <button class="ic" id="prev" type="button" aria-label="Previous project">‹</button>
+      <button class="ic" id="next" type="button" aria-label="Next project">›</button>
+      <button class="ic" id="close" type="button" aria-label="Close">×</button>
+    </div>
+  </div></div>
+  <div class="wrap dv" id="sheet-body"></div>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Certificate" hidden>
+  <button class="ic" id="lb-close" type="button" aria-label="Close">×</button>
+  <img id="lb-img" alt="">
+</div>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const GH='https://github.com/0Advi';
+const $=id=>document.getElementById(id);
 
 const jobs=[
   {title:'Co-founder and Developer',org:'RetailExpansion (Z-Matrix platform)',when:'May 2026 – Present',
    note:'Multi-tenant workflow SaaS that runs new retail store openings, live with Blue Tokai.',
-   pts:[
-    'Built signed webhook delivery with a transactional outbox: concurrent workers, jittered retries, HMAC signing with secret rotation and SSRF protection.',
+   pts:['Built signed webhook delivery with a transactional outbox: concurrent workers, jittered retries, HMAC signing with secret rotation and SSRF protection.',
     'Hardened the live app: rate limiting on the real client IP, magic-byte upload checks, shorter token refresh windows and a content security policy.',
     'Added Playwright end-to-end tests per role, two-client isolation tests and OpenAPI drift checks to CI, with production releases gated by review.',
     'Built dashboard health checks that flag a stalled workflow engine or client database within 60 seconds, and an evaluation harness for the LLM agent that configures client workflows.'],
    tags:['FastAPI','PostgreSQL','React','Railway','Vercel','GitHub Actions','Playwright']},
-  {title:'Website Reliability Engineering Intern',org:'Muskurahat Foundation',when:'6-month internship',
-   note:'',
+  {title:'Website Reliability Engineering Intern',org:'Muskurahat Foundation',when:'6-month internship',note:'',
    pts:['Supported the availability, performance and security of the foundation\'s website.'],
    tags:['Monitoring','Web reliability']}
 ];
 
-const feat=[
-  {name:'Deep Research Team',sub:'Multi-agent research with verified citations',when:'Dec 2026',
-   d:'LLM agents research a question on the web, then check every statement in the report against an exact source quote. Runs on a local 4B model.',
-   big:'58/60',bigc:'var(--yel)',res:'planted misquotes caught, while 23 of 24 fair statements passed. 509 tests, 92% server coverage.',pct:96.7,
-   tags:['LangGraph','FastAPI','Ollama','RAG','MCP','Docker'],link:GH+'/deep-research-team',demo:'https://0advi.github.io/deep-research-team/'},
-  {name:'Undotrail',sub:'Safety gateway for AI agent actions',when:'Dec 2026',status:'v0.1 alpha',
-   d:'Stops an agent\'s retried tool calls from running twice, logs every change and supports undo, so agents can act on real systems safely.',
-   big:'0/92',bigc:'var(--cyan)',res:'refunds duplicated or lost across 104 forced crashes. Without the gateway, 20 of 49 were paid twice.',pct:100,
-   tags:['Python','MCP','asyncio','SQLite','Crash recovery'],link:GH+'/undotrail'},
-  {name:'Introspective Perception',sub:'Failure prediction for self-driving vision',when:'Oct 2026',status:'In progress',
-   d:'A GRU watches a YOLOv8 detector and predicts when it is about to miss a braking hazard in fog, rain, glare or night, so the car can slow down in time.',
-   big:'0.73',bigc:'var(--yel)',res:'AUROC on held-out weather vs 0.67 for the confidence baseline, at 4.4 ms per frame on CPU. Trained on 51,738 simulated frames.',pct:73,
-   tags:['PyTorch','YOLOv8','GRU','MetaDrive','WebSocket'],link:GH+'/introspective-perception'},
-  {name:'Faultline',sub:'AI chaos engineering lab',when:'Oct 2026',status:'Repo owner, 4-person team',
-   d:'Three LangGraph agents plan, run and explain fault experiments on a 25-service demo shop, with a kill switch and automatic restore on every fault.',
-   big:'20',bigc:'var(--red)',res:'auto-reverting fault scenarios, with impact measured on 10 customer paths from traces, metrics and logs.',pct:80,
-   tags:['LangGraph','Docker Compose','OpenTelemetry','Prometheus','Jaeger'],link:GH+'/faultline'}
+/* c: colour of the headline figure. big: shown as a large card. */
+const P=[
+{id:'deep-research-team',big:1,name:'Deep Research Team',sub:'Multi-agent research where every statement is proven',when:'Dec 2026',c:'var(--yel)',
+ d:'AI agents research a question on the web, write a report, and check every statement against the exact words of its source. Runs on an 8 GB laptop.',
+ stat:['58/60','planted misquotes caught, 23 of 24 fair statements passed'],
+ stack:['Python','LangGraph','FastAPI','Ollama','SQLite vector search','MCP','Docker'],
+ links:[['GitHub',GH+'/deep-research-team'],['Live demo','https://0advi.github.io/deep-research-team/']],
+ nums:[['58/60','wrong statements caught when a report misquotes its source'],['2/20','new prompt-injection attacks got through to the writer, down from 5 without the guard'],['509','tests, covering 92% of the server code'],['2.5 GB','free local model (qwen3:4b); only the searches leave the laptop']],
+ what:'Deep research tools write convincing reports, but an ICLR 2026 audit found only 40 to 80 percent of their citations hold up. This team of agents cites a source for every statement, opens the word-for-word quote behind it, and checks the two against each other: first with plain code, then with a model. Anything that does not hold is corrected, replaced by the quote, or underlined in red.',
+ how:['A planner splits the question; you can approve the plan.','Three researchers search and read in parallel branches; a reviewer sends gaps back to the planner.','A judge settles contradictions between sources, then a writer drafts the report.','A fact checker compares each statement with its quote, and a repair step fixes what fails.','Everything is recorded, so a whole research run plays back in half a minute without a model.'],
+ built:['Designed the LangGraph team with pauses for the user and a checkpoint after every step.','Followed one rule throughout: plain code where it can, a model only where it must. That made a quick look three to seven times faster on the same laptop.','Built the evaluation: planted misquotes, a public VitaminC sample, and a prompt-injection test set.','Built the browser page: open the quote behind any citation, remove a source to see which statements fall, and replay the run.'],
+ learn:['A model is most reliable when it answers one narrow yes-or-no question, and plain code does everything that can be checked exactly.','An evaluation is only honest if you plant the errors yourself and report the failures next to the wins.','Web pages are untrusted input: an agent that reads the web needs a guard against instructions hidden in them.'],
+ strong:['LLM evaluation','Agent design','Prompt-injection defence','Testing discipline']},
+
+{id:'undotrail',big:1,name:'Undotrail',sub:'Safety gateway for AI agent actions',when:'Dec 2026',badge:'v0.1 alpha',c:'var(--cyan)',
+ d:'Sits between an AI agent and its tools so a retried action never runs twice, every change is recorded, and anything can be undone.',
+ stat:['0 of 92','refunds paid twice across 104 forced crashes'],
+ stack:['Python','MCP','asyncio','SQLite','Idempotency','mypy'],
+ links:[['GitHub',GH+'/undotrail']],
+ nums:[['0 of 92','refunds paid twice or lost with Undotrail, across 104 random kills'],['20 of 49','refunds paid twice without it'],['0 lines','of agent code to change: it speaks MCP to any agent']],
+ what:'An agent issues a refund, the connection drops, it tries again, and the customer is paid twice. Undotrail stands between the agent and its MCP tools: an identical call gets the first call\'s answer, a lost answer is checked before anything runs again, risky actions can wait for a person\'s approval, and one action or a whole session can be undone.',
+ how:['Each tool is classed as a read or a change, with optional rules in one YAML file.','A change gets a unique marker, so after a timeout Undotrail can look for it and see whether it went through.','If it still cannot tell, it stops and asks a person rather than guessing.','Every change is written to a local trail with its arguments and answer, which drives undo, approval and a small dashboard.'],
+ built:['Wrote the gateway, the rule language and the command-line tools.','Built a crash benchmark that kills the gateway or the payment service with SIGKILL at random moments and then counts the money.','Published a plain warning listing the cases where version 0.1 can still act twice, with fixes planned for 0.2.'],
+ learn:['Exactly-once is not something a network gives you; you build it from idempotency, verification and a record.','A crash test that counts real outcomes is more convincing than any number of unit tests.','Saying clearly what your tool cannot do yet is part of making it safe.'],
+ strong:['Distributed-systems correctness','Failure testing','Safety by design','Developer tooling']},
+
+{id:'introspective-perception',big:1,name:'Introspective Perception',sub:'Predicting when a self-driving camera will fail',when:'Oct 2026',badge:'In progress',c:'var(--yel)',
+ d:'A GRU watches a YOLOv8 detector and predicts, a few frames ahead, when it is about to miss a braking hazard in fog, rain, glare or night.',
+ stat:['0.73','AUROC in held-out weather, vs 0.67 for the confidence baseline'],
+ stack:['PyTorch','YOLOv8','GRU','OpenCV','MetaDrive','FastAPI','WebSocket'],
+ links:[['GitHub',GH+'/introspective-perception']],
+ nums:[['0.73','AUROC on weather the model never saw, vs 0.67 for confidence alone'],['51,738','labelled simulator frames (3.8 GB), published with checksums'],['4.4 ms','per frame on a CPU']],
+ what:'Camera detectors fail quietly in bad weather. Instead of trying to build a better detector, this project predicts when the existing one is about to miss something that matters, so the car can switch to Caution or Critical driving before it is too late.',
+ how:['MetaDrive renders driving scenes with scripted hazards.','Calibrated effects add fog, rain, night, glare and blur.','A frozen YOLOv8n detects objects; forward hooks read MC dropout, head-ensemble disagreement and Mahalanobis distance.','A GRU turns these signals over time into the risk of a failure in the next 0.5 seconds.','A fallback policy maps the risk to Normal, Caution or Critical.'],
+ built:['Wrote the research proposal and the 16-week plan, then rebuilt it to run on an Apple M1 by moving from CARLA to MetaDrive.','Built the dataset pipeline, the uncertainty signals and the temporal monitor.','Built a demo app with live, replay and results views. The closed-loop driving evaluation is still to come.'],
+ learn:['How epistemic uncertainty differs from aleatoric, and how MC dropout and Mahalanobis distance estimate it.','Why AUROC on held-out conditions says more than accuracy on familiar ones.','How to scope research to the hardware you actually have.'],
+ strong:['Computer vision','Research design','Uncertainty estimation']},
+
+{id:'faultline',big:1,name:'Faultline',sub:'AI chaos engineering lab',when:'Oct 2026',badge:'Repo owner, 4-person team',c:'var(--red)',
+ d:'Safe, bounded fault experiments on a 25-service demo shop, with LangGraph agents that plan the experiments and explain what broke.',
+ stat:['20','auto-reverting fault scenarios across 10 customer paths'],
+ stack:['Python','LangGraph','Docker Compose','OpenTelemetry','Prometheus','Jaeger','flagd'],
+ links:[['GitHub',GH+'/faultline']],
+ nums:[['25','services in the OpenTelemetry demo shop under test'],['20','guarded fault scenarios in 11 categories'],['13 of 13','curated held-out cases matched by the rule-based diagnoser'],['~300','automated tests']],
+ what:'Chaos engineering only helps if it is safe to run and easy to learn from. Faultline treats safety and evidence as features: every experiment has a target allowlist, a hard deadline and abort thresholds, faults are restored by an independent supervisor, and results are exported as structured evidence.',
+ how:['A health gate checks the shop is healthy before any fault.','A fault is written to a journal before it is applied, so a restart knows what to undo.','Ten customer journeys are probed while traces, metrics and logs are collected.','The experiment stops itself on a shop outage, blast-radius spread or a 60-second cap.','Planner, analyst and campaign agents propose experiments, explain findings and suggest fixes.'],
+ built:['Set up the repo and sandbox, wrote the phased plan and the phase 0 contracts.','Integrated my teammates\' phase branches and connected the workbench to the controller.','Built the whole AI Chaos Lab, including the scenarios, the agents and the demo tooling.'],
+ learn:['Restoration has to be done by a separate process, because the one that injected the fault may be the one that crashed.','Traces, metrics and logs answer different questions, and an outage needs all three.','How to run a team repo: plans, contracts and integration branches that keep four people moving together.'],
+ strong:['Reliability engineering','Observability','Team leadership','Safety thinking']},
+
+{id:'retailexpansion',name:'RetailExpansion',sub:'Production workflow SaaS, co-founder',when:'May 2026 – Present',c:'var(--yel)',
+ d:'Runs the whole life of a new café site, from business development through legal, design and launch, live with Blue Tokai.',
+ stat:['~660','commits across the production app and its rebuild'],
+ stack:['FastAPI','PostgreSQL','React','Operaton (BPMN)','Railway','Vercel','Playwright'],
+ links:[],
+ nums:[['842','backend tests in the production app'],['122','write routes checked by one central guard for the read-only role'],['60 s','for health checks to flag a stalled engine or database']],
+ what:'A multi-tenant SaaS for opening retail stores. A site moves from a lead through legal, finance, design, project execution and launch, with roles, approvals and audit at every step. The team is now rebuilding it as a platform where each client gets its own workflow engine and database.',
+ how:['React app on Vercel, FastAPI on Railway, PostgreSQL on Supabase.','Seven enforcement layers: token, account, tenant, role, module, object and business rules.','Status changes lock the site row, so two people cannot approve the same site at once.','Audit and notification rows are written in the same transaction as the change.'],
+ built:['Signed webhook delivery with a transactional outbox, SKIP LOCKED claims, jittered retries, HMAC with secret rotation and SSRF protection.','A security hardening batch: real-IP rate limiting, magic-byte upload checks, a 48-hour refresh window and a content security policy.','A read-only observer role, a vendor portal, cross-module access grants and an undo table for reversible actions.','On the rebuild: infrastructure as code, test and production environments, and a six-job CI pipeline with isolation and end-to-end tests.'],
+ learn:['A database commit and an HTTP call can never be atomic, which is why the outbox pattern exists.','How to handle a production incident: roll back fast, then re-land carefully.','A test that only checks strings in a file tests nothing; good tests run the real code.'],
+ strong:['Application security','Production ownership','CI/CD','Concurrency']},
+
+{id:'matrix-configurator',name:'Matrix Configurator',sub:'Prototype that led to the platform rebuild',when:'Oct 2026',c:'var(--cyan)',
+ d:'Made a hard-coded app data-driven, with an AI agent that can configure it through 27 operations exposed as a CLI and an MCP server.',
+ stat:['27','agent operations over CLI and MCP'],
+ stack:['NocoBase','Node','MCP','PostgreSQL','FastAPI','React'],
+ links:[['GitHub',GH+'/matrix-configurator']],
+ nums:[['27','configuration operations for the AI agent'],['6','proposed database migrations, validated against the real schema']],
+ what:'A research spike: could the production app\'s hard-coded modules become data that each client configures? The first commit is the unmodified app, so every later change is visible as a diff.',
+ how:['A sandbox copy of the app with data-driven modules and a publish API.','NocoBase as the design-time draft store.','An agent configurator editing the same drafts as the visual one.','Workflow-engine spikes comparing Operaton and SpiffWorkflow.'],
+ built:['Turned the sandbox app modular and added the configurator to its admin area.','Wrote the schema audit and the open-source gap analysis.','Ran the engine spikes that fed the decision to build the platform on Operaton.'],
+ learn:['A short, well-recorded spike is a cheap way to make a big architecture decision.','Keeping the original as the first commit makes every change reviewable.'],
+ strong:['Architecture research','Agent tooling']},
+
+{id:'skyway',name:'SkyWay',sub:'Flight reservation system',when:'Sep 2026',c:'var(--yel)',
+ d:'Search, booking and cancellation for flights, with a fix for the classic last-seat race.',
+ stat:['1 of 10','concurrent requests for the last seat succeeded, as it should'],
+ stack:['Flask','SQLAlchemy','Alembic','SQLite','Flask-Login'],
+ links:[['GitHub',GH+'/skyway-flight-reservation']],
+ nums:[['1 of 10','concurrent bookings for the last seat succeeded'],['6','currencies from one rate table'],['5 tables','with a composite unique key on each flight']],
+ what:'A full booking system: search by route, date and party size, nearby-date suggestions, party bookings under one reference, cancellations and an admin panel.',
+ how:['Seat booking uses one conditional UPDATE that only succeeds while seats remain.','Prices are stored as NUMERIC(10,2) and times in UTC.','Per-role login rate limits and password strength checks.'],
+ built:['Found and fixed a check-then-decrement race that let two people take the last seat.','Fixed repeated cancellations inflating a 200-seat plane to 210 seats.','Wrote the migrations and the security rules.'],
+ learn:['An atomic conditional UPDATE often beats a row lock: one round trip and no lock held across app code.','Money never belongs in a float.'],
+ strong:['Database correctness','Backend design']},
+
+{id:'bioveritas',name:'BioVeritas',sub:'Medical text credibility checker',when:'Sep 2026',c:'var(--red)',
+ d:'Scores how health articles are written and checks claims against PubMed. A sealed test exposed a weakness that cross-validation hid.',
+ stat:['100% → 15%','accuracy on fake-academic text once tested outside the training data'],
+ stack:['Flask','scikit-learn','NLI','PubMed API'],
+ links:[['GitHub',GH+'/BioVeritas']],
+ nums:[['82.4%','cross-validated accuracy after a larger corpus'],['15%','accuracy on a sealed fake-academic probe, which is why the corpus stays off'],['32','pytest cases, plus the probe in CI']],
+ what:'An ensemble classifier that judges how medical text is written, highlights warning signs, and verifies individual claims against PubMed abstracts with natural language inference. It is honest about scope: it judges writing, not truth.',
+ how:['TF-IDF with logistic regression, calibrated SVM and random forest in a soft vote.','Rule-based warning signs and evidence markers, shown but not scored.','Claim extraction, PubMed retrieval and NLI give supported, refuted or not addressed.'],
+ built:['Built a new corpus pipeline from PUBHEALTH with caching and provenance.','Designed the sealed four-quadrant probe that caught the domain gap.','Fixed a DOM XSS and added a page where the model reports its own accuracy and limits.'],
+ learn:['A test set from the training distribution cannot detect a domain gap.','Better cross-validation numbers can hide a worse model.'],
+ strong:['ML evaluation','Scientific honesty']},
+
+{id:'food-portion',name:'Food portion estimation',sub:'Nutrition from one overhead photo',when:'Aug 2026',c:'var(--cyan)',
+ d:'Estimates mass, calories and macros from a single RGB-D image on Nutrition5k, compared against Google\'s published baseline.',
+ stat:['16.8%','mass error, below Google\'s published 18.9%'],
+ stack:['PyTorch','RGB-D','Nutrition5k','Apple MPS'],
+ links:[['GitHub','https://github.com/foodportion4-boop/foodportionestimation']],
+ nums:[['16.8%','mass error vs 18.9% for Google\'s RGB-D baseline'],['19.0%','calorie error vs 18.8% for Google'],['74%','of the oracle-ingredient gain captured by predicted ingredients']],
+ what:'My computer vision minor project. Two approaches share one evaluator: a CNN that regresses nutrition directly, and a geometric branch that turns depth into food volume and then into nutrition.',
+ how:['Download only the 2.1 GB overhead RGB-D slice instead of the 181 GB archive.','Direct branch: RGB-D CNN to five targets.','Geometric branch: depth to plate plane to volume to density to nutrition, optionally guided by predicted ingredients.'],
+ built:['Built both branches and the shared evaluator on an 8 GB M1.','Found three errors in the dataset\'s documentation and guarded against them in code.','Made the geometric branch report when its own assumptions fail.'],
+ learn:['Read the data, not just the docs: one wrong column would have shifted every field.','An interpretable model that knows when it is unreliable can be worth more than a slightly better black box.'],
+ strong:['Computer vision','Data engineering']},
+
+{id:'phishguard',name:'PhishGuard',sub:'Phishing domain detection',when:'Oct 2026',badge:'Private repo',c:'var(--yel)',
+ d:'Flags phishing domains from URL and domain features, tuned for a low false positive rate, with a separate TLS and certificate collector.',
+ stat:['96.8%','precision at a 1.27% false positive rate on held-out domains'],
+ stack:['Python','scikit-learn','SHAP','Streamlit','GitHub Actions'],
+ links:[],
+ nums:[['35,521','domains in the training data (PhiUSIIL)'],['1.27%','false positive rate on 7,105 held-out domains'],['63','tests on Python 3.11, 3.12 and 3.13']],
+ what:'A network security mini-project. The installed model learns lexical URL and domain features; a separate collector gathers TLS certificates, Certificate Transparency history and registration data for time-split experiments.',
+ how:['Features include brand tokens, edit distance and Unicode confusable skeletons for look-alike characters.','Domain-disjoint, time-ordered splits with calibration and a threshold set for at most 1% false positives.','SHAP explanations in a Streamlit demo.'],
+ built:['Built the collector, the features, the evaluation design and the demo.','Ran ablations to check the model was not just learning domain age.'],
+ learn:['Precision matters more than accuracy when users stop trusting a tool that flags real sites.','Random splits leak the future; time-ordered splits are the honest test.'],
+ strong:['Security ML','Evaluation design']},
+
+{id:'intern-radar',name:'Intern Radar',sub:'Job search automation',when:'Nov 2026',c:'var(--cyan)',
+ d:'Sweeps company job boards, triages roles with a cheap LLM under a privacy guard, and prepares emails that a human always sends.',
+ stat:['0','emails sent without a human pressing Send'],
+ stack:['Python','LLM APIs','Gmail drafts','Swift','launchd'],
+ links:[['GitHub',GH+'/intern-radar']],
+ nums:[['4','job board platforms swept on a schedule'],['0','secrets in files: keys live in the macOS Keychain']],
+ what:'Automation for my own internship search: job boards to triage to a tracker to tailored Gmail drafts to a menu-bar widget.',
+ how:['Scheduled sweeps of Greenhouse, Lever, Ashby and Workday boards.','LLM triage with caching, schema validation, daily caps and a guard that keeps personal details out of prompts.','A tracker from lead to replied, and drafts with the right resume attached.'],
+ built:['Wrote the whole pipeline in standard-library Python, plus the Swift widget.','Treated every page and email as data, never as instructions.'],
+ learn:['Automation that speaks for you should always stop for a human before it sends.'],
+ strong:['Automation','LLM safety']},
+
+{id:'xai-proctoring',name:'XAI Proctoring',sub:'Explainable exam proctoring prototype',when:'Mar 2026',badge:'Prototype',c:'var(--yel)',
+ d:'In-browser face, gaze and phone detection with multi-frame confirmation to cut false alarms, and an appeal flow for students.',
+ stat:['In-browser','detection, so video never leaves the device'],
+ stack:['Next.js','TensorFlow.js','MediaPipe','COCO-SSD','Express'],
+ links:[['GitHub',GH+'/xai-proctoring-showcase']],
+ nums:[['3','views: student, proctor and admin']],
+ what:'A showcase of an explainable proctoring system with a mock backend. Detection runs in the browser, and only tagged snippets are saved.',
+ how:['MediaPipe face detection and FaceMesh gaze, COCO-SSD for phones.','Multi-frame confirmation and cooldowns before anything is flagged.','A student appeal flow for every flag.'],
+ built:['Built the dashboard, the detection pipeline and the architecture documentation.'],
+ learn:['False positives are the real cost in proctoring, so confirmation over several frames matters more than raw sensitivity.'],
+ strong:['Applied computer vision','Privacy by design']},
+
+{id:'personifi-aria',name:'Personifi-Aria',sub:'AI travel guide bot (team contributor)',when:'Feb – Mar 2026',c:'var(--cyan)',
+ d:'A Telegram travel assistant. I contributed caching, ride-price comparison, an engagement-scoring subagent and concurrency fixes.',
+ stat:['34','of my commits on a team repo of about 240'],
+ stack:['TypeScript','Fastify','PostgreSQL','Groq Llama 3.3','Telegram'],
+ links:[['GitHub',GH+'/personifi-aria']],
+ nums:[['34','commits contributed']],
+ what:'A team-built AI travel guide on Telegram, using live weather, places, currency and flight data.',
+ how:['Fastify service with PostgreSQL, Groq-hosted Llama 3.3 and Google Places.'],
+ built:['TTL caching across weather, places, currency and flights.','Bengaluru ride-price surge heuristics.','A "Pulse" engagement-scoring subagent, then fixes for its concurrency and persistence.','A conversation agenda planner and proactive greetings.'],
+ learn:['How to contribute well to a codebase someone else owns.'],
+ strong:['Teamwork','TypeScript backend']},
+
+{id:'nexacred',name:'NexaCred',sub:'Credit scoring with an on-chain registry',when:'Aug 2025',c:'var(--yel)',
+ d:'A credit-scoring platform with a Flask API and a Solidity contract that keeps an append-only score history.',
+ stat:['Append-only','score and fraud-flag history on chain'],
+ stack:['Flask','MongoDB','scikit-learn','Solidity'],
+ links:[['GitHub',GH+'/-nexacred-metamask-enhanced']],
+ nums:[['28','of my commits on a team of about 65']],
+ what:'An earlier team project: an ML credit score behind a REST API, with a blockchain registry for the score history.',
+ how:['scikit-learn model over engineered financial features.','Admin-controlled Solidity registry with events for every change.'],
+ built:['Wrote the Solidity contract: score history with reason and actor, and an immutable fraud-flag history.','Set up Docker and deployment.'],
+ learn:['Immutability on chain is in tension with a person\'s right to have their data erased.'],
+ strong:['Smart contracts']}
 ];
 
-const more=[
-  {name:'SkyWay',k:'Flight reservation system · Flask, SQLAlchemy',d:'Fixed a double-booking race with one atomic seat update: in a test of 10 concurrent requests for the last seat, exactly one succeeded.',link:GH+'/skyway-flight-reservation'},
-  {name:'BioVeritas',k:'Medical text credibility checker · scikit-learn, NLI',d:'Scores how health articles are written and checks claims against PubMed. A sealed test exposed a domain gap that cross-validation hid.',link:GH+'/BioVeritas'},
-  {name:'Food portion estimation',k:'Computer vision · PyTorch, RGB-D',d:'Estimates mass and calories from one overhead photo. Mass error of 16.8%, below Google\'s published 18.9% baseline on Nutrition5k.',link:'https://github.com/foodportion4-boop/foodportionestimation'},
-  {name:'PhishGuard',k:'Phishing domain detection · scikit-learn, SHAP',d:'Random forest on URL and domain features from 35,521 domains: 96.8% precision at a 1.27% false positive rate on held-out data.',link:''},
-  {name:'Intern Radar',k:'Job search automation · Python, LLMs',d:'Sweeps company job boards, triages roles with a cheap LLM under a privacy guard, and drafts emails that a human always sends.',link:GH+'/intern-radar'}
+const certs=[
+  {img:'certs/coursera-kookgw2de531.jpg',name:'Advanced Deep Learning Techniques for Computer Vision',org:'MathWorks',date:'Oct 2025',code:'KOOKGW2DE531'},
+  {img:'certs/coursera-17pxgoa4uw5h.jpg',name:'Ordered Data Structures',org:'University of Illinois Urbana-Champaign',date:'Oct 2024',code:'17PXGOA4UW5H'},
+  {img:'certs/coursera-vk73tmtlvyoc.jpg',name:'Research Methodologies',org:'Queen Mary University of London',date:'Oct 2025',code:'VK73TMTLVYOC'},
+  {img:'certs/coursera-t4gvkrvby2nt.jpg',name:'Introduction to Java and Object-Oriented Programming',org:'University of Pennsylvania',date:'Oct 2024',code:'T4GVKRVBY2NT'}
 ];
 
 const skills=[
@@ -316,7 +584,9 @@ const skills=[
   {h:'Practices',l:['Threat-aware design','Observability','Idempotency','Calibration','Testing']}
 ];
 
-document.getElementById('jobs').innerHTML=jobs.map(j=>`
+const tags=a=>`<div class="tags">${a.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+
+$('jobs').innerHTML=jobs.map(j=>`
   <article class="job">
     <div><div class="when">${esc(j.when)}</div></div>
     <div>
@@ -324,77 +594,205 @@ document.getElementById('jobs').innerHTML=jobs.map(j=>`
       <div class="org">${esc(j.org)}</div>
       ${j.note?`<p style="color:var(--mute);margin-top:6px">${esc(j.note)}</p>`:''}
       <ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
-      <div class="tags">${j.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+      ${tags(j.tags)}
     </div>
   </article>`).join('');
 
-document.getElementById('feat').innerHTML=feat.map(p=>`
-  <article class="card">
-    <div class="k"><span>${esc(p.when)}</span>${p.status?`<span class="status">${esc(p.status)}</span>`:''}</div>
-    <h3>${esc(p.name)}</h3>
-    <div class="sub">${esc(p.sub)}</div>
-    <p class="d">${esc(p.d)}</p>
-    <div class="res"><strong style="color:${p.bigc}">${esc(p.big)}</strong><span>${esc(p.res)}</span></div>
-    <div class="bar" aria-hidden="true"><i style="width:${p.pct}%;background:${p.bigc}"></i></div>
-    <div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-    <div class="foot"><a href="${esc(p.link)}" target="_blank" rel="noopener">View on GitHub →</a>${p.demo?`<a href="${esc(p.demo)}" target="_blank" rel="noopener">Live demo →</a>`:''}</div>
+$('cards').innerHTML=P.map((p,i)=>`
+  <button class="card spot${p.big?' big':''}" type="button" data-i="${i}" aria-haspopup="dialog" aria-label="${esc(p.name)}: ${esc(p.sub)}. Open the deep dive">
+    <span class="k"><span>${esc(p.when)}</span>${p.badge?`<span class="badge">${esc(p.badge)}</span>`:''}</span>
+    <span class="ttl">${esc(p.name)}</span>
+    <span class="sub">${esc(p.sub)}</span>
+    <span class="d">${esc(p.d)}</span>
+    <span class="stat"><strong style="color:${p.c}">${esc(p.stat[0])}</strong><span>${esc(p.stat[1])}</span></span>
+    ${p.big?`<span class="tags">${p.stack.slice(0,5).map(t=>`<span>${esc(t)}</span>`).join('')}</span>`:''}
+    <span class="open">Open the deep dive <span aria-hidden="true">→</span></span>
+  </button>`).join('');
+
+$('certs').innerHTML=certs.map(c=>`
+  <article class="cert spot">
+    <button class="thumb" type="button" data-full="${esc(c.img)}" data-alt="${esc(c.name)} certificate"><img src="${esc(c.img)}" alt="Coursera certificate: ${esc(c.name)}, ${esc(c.org)}" loading="lazy" width="1200" height="928"></button>
+    <h4>${esc(c.name)}</h4>
+    <div class="k">${esc(c.org)} · Coursera · ${esc(c.date)}</div>
+    <a href="https://coursera.org/verify/${esc(c.code)}" target="_blank" rel="noopener">Verify certificate ${esc(c.code)} →</a>
   </article>`).join('');
 
-document.getElementById('more').innerHTML=more.map(p=>`
-  <article class="mini">
-    <h3>${esc(p.name)}</h3>
-    <div class="k">${esc(p.k)}</div>
-    <p>${esc(p.d)}</p>
-    ${p.link?`<a href="${esc(p.link)}" target="_blank" rel="noopener">View on GitHub →</a>`:`<span class="k" style="margin-top:auto;padding-top:12px">Private repository</span>`}
-  </article>`).join('');
+$('skills-grid').innerHTML=skills.map(s=>`<div><h3>${esc(s.h)}</h3><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
-document.getElementById('skills-grid').innerHTML=skills.map(s=>`
-  <div><h3>${esc(s.h)}</h3><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+/* deep dive */
+const body=$('sheet-body'),sheet=$('sheet');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=-1,lastFocus=null;
+const deep=p=>`
+  <div class="top">
+    <div>
+      <h2 id="sheet-title" tabindex="-1">${esc(p.name)}</h2>
+      <p class="sub">${esc(p.sub)}</p>
+    </div>
+    <div class="facts">
+      <div><b>When</b><span>${esc(p.when)}${p.badge?' · '+esc(p.badge):''}</span></div>
+      <div><b>Stack</b><span>${esc(p.stack.join(', '))}</span></div>
+      ${p.links.length?`<div class="links2">${p.links.map(([t,u])=>`<a class="btn${t==='Live demo'?' pri':''}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} →</a>`).join('')}</div>`:''}
+    </div>
+  </div>
+  <div class="nums">${p.nums.map(([n,t])=>`<div class="num"><strong style="color:${p.c}">${esc(n)}</strong><span>${esc(t)}</span></div>`).join('')}</div>
+  <div class="cols">
+    <div>
+      <div class="blk"><h3>What it is</h3><p>${esc(p.what)}</p></div>
+      <div class="blk"><h3>How it works</h3><ol>${p.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>
+      <div class="blk"><h3>What I built</h3><ul>${p.built.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+    </div>
+    <div>
+      <div class="learn"><h3>What I learned</h3><ul style="padding-inline-start:20px;margin:0;color:var(--soft)">${p.learn.map(x=>`<li style="margin-top:8px">${esc(x)}</li>`).join('')}</ul></div>
+      <div class="learn"><h3>Strengths it shows</h3><ul class="strengths">${p.strong.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+    </div>
+  </div>
+  <div class="next">
+    <button class="btn" type="button" data-go="-1">← ${esc(P[(P.indexOf(p)-1+P.length)%P.length].name)}</button>
+    <button class="btn pri" type="button" data-go="1">${esc(P[(P.indexOf(p)+1)%P.length].name)} →</button>
+  </div>`;
 
-// hide the resume button until resume.pdf is added next to this page
-const rb=document.getElementById('resume');
-fetch('resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)rb.hidden=true}).catch(()=>{rb.hidden=true});
+const rectOf=i=>{const c=document.querySelector(`.card[data-i="${i}"]`);return c?c.getBoundingClientRect():null};
+const setClip=r=>{
+  const W=innerWidth,H=innerHeight;
+  if(!r){sheet.style.cssText='';return}
+  sheet.style.setProperty('--ct',Math.max(0,r.top)+'px');sheet.style.setProperty('--cl',Math.max(0,r.left)+'px');
+  sheet.style.setProperty('--cr',Math.max(0,W-r.right)+'px');sheet.style.setProperty('--cb',Math.max(0,H-r.bottom)+'px');
+  sheet.style.setProperty('--cr2','18px');
+};
+const bg=on=>['main','nav','footer'].forEach(q=>{const el=document.querySelector(q);if(el)el.inert=on});
+const show=(i,fromCard)=>{
+  const swap=!sheet.hidden;
+  cur=(i+P.length)%P.length;const p=P[cur];
+  body.innerHTML=deep(p);$('sheet-bar-title').textContent=p.name;
+  if(sheet.hidden){
+    lastFocus=document.activeElement;
+    const r=fromCard&&!still?rectOf(cur):null;
+    sheet.style.transition='none';setClip(r);sheet.hidden=false;document.body.classList.add('locked');bg(true);
+    sheet.offsetWidth;sheet.style.transition='';
+    requestAnimationFrame(()=>setClip(null));
+  }
+  sheet.scrollTop=0;(swap?$('sheet-title'):$('close')).focus({preventScroll:true});
+  if(location.hash!=='#'+p.id)history.pushState(null,'','#'+p.id);
+};
+const hide=(fromHash)=>{
+  if(sheet.hidden)return;
+  const r=!still?rectOf(cur):null;
+  bg(false);
+  const done=()=>{sheet.hidden=true;sheet.style.cssText='';document.body.classList.remove('locked');if(typeof kick==='function')kick();lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true})};
+  if(r&&r.bottom>0&&r.top<innerHeight){setClip(r);setTimeout(done,430)}else done();
+  if(!fromHash&&location.hash)history.pushState(null,'',location.pathname+location.search+'#projects');
+  cur=-1;
+};
+$('cards').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)show(+c.dataset.i,true)});
+body.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)show(cur+ +b.dataset.go,false)});
+$('close').addEventListener('click',()=>hide(false));
+$('prev').addEventListener('click',()=>show(cur-1,false));
+$('next').addEventListener('click',()=>show(cur+1,false));
+addEventListener('keydown',e=>{
+  if(!$('lb').hidden){if(e.key==='Escape')closeLb();else if(e.key==='Tab'){e.preventDefault();$('lb-close').focus()}return}
+  if(sheet.hidden)return;
+  if(e.key==='Escape')hide(false);
+  else if(e.key==='ArrowRight')show(cur+1,false);
+  else if(e.key==='ArrowLeft')show(cur-1,false);
+  else if(e.key==='Tab'){const f=[...sheet.querySelectorAll('a[href],button')];if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+const route=()=>{const h=location.hash.slice(1);const i=P.findIndex(p=>p.id===h);if(i>=0){if(i!==cur)show(i,false)}else hide(true)};
+addEventListener('popstate',route);
+route();
 
-// show photo.jpg in the avatar circle once it exists
-const img=new Image();
-img.onload=()=>{const a=document.getElementById('avatar');a.textContent='';img.alt='';a.appendChild(img)};
-img.src='photo.jpg';
+/* certificate lightbox */
+const lb=$('lb'),lbImg=$('lb-img');let lbFrom=null;
+const closeLb=()=>{lb.hidden=true;kick();if(sheet.hidden){document.body.classList.remove('locked');bg(false)}lbFrom&&lbFrom.focus()};
+document.addEventListener('click',e=>{const t=e.target.closest('.thumb');if(!t)return;lbFrom=t;lbImg.src=t.dataset.full;lbImg.alt=t.dataset.alt;lb.hidden=false;document.body.classList.add('locked');bg(true);$('lb-close').focus()});
+lb.addEventListener('click',e=>{if(e.target!==lbImg)closeLb()});
 
-// copy email
-const cp=document.getElementById('copy'),out=document.getElementById('copied');
-cp.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('adityakursingh2005@gmail.com');out.textContent='Copied'}
-  catch(e){out.textContent='Select the address below to copy it'}
-  setTimeout(()=>out.textContent='',2500);
+/* photo appears once photo.jpg exists */
+const img=new Image();img.onload=()=>{const a=$('avatar');a.textContent='';img.alt='';a.appendChild(img)};img.src='photo.jpg';
+
+$('copy').addEventListener('click',async()=>{
+  const o=$('copied');
+  try{await navigator.clipboard.writeText('adityakursingh2005@gmail.com');o.textContent='Copied'}catch(err){o.textContent='Select the address below to copy it'}
+  setTimeout(()=>o.textContent='',2500);
 });
 
-// hero picture: a living field of coloured cells, like a heat map of a running system
-const cv=document.getElementById('field'),cx=cv.getContext('2d');
+/* spotlight and tilt that follow the pointer */
+const fine=matchMedia('(pointer: fine)').matches;
+document.addEventListener('pointermove',e=>{
+  const s=e.target.closest&&e.target.closest('.spot');if(!s)return;
+  const r=s.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  s.style.setProperty('--mx',x+'px');s.style.setProperty('--my',y+'px');
+  if(fine&&!still&&s.classList.contains('card')){s.style.setProperty('--ry',((x/r.width-.5)*6).toFixed(2)+'deg');s.style.setProperty('--rx',((.5-y/r.height)*6).toFixed(2)+'deg')}
+},{passive:true});
+document.addEventListener('pointerout',e=>{const s=e.target.closest&&e.target.closest('.card');if(s&&!s.contains(e.relatedTarget)){s.style.setProperty('--rx','0deg');s.style.setProperty('--ry','0deg')}});
+
+/* the background: a grid of cells that glows and leaves a trail behind the pointer */
+const cv=$('field'),cx=cv.getContext('2d');
 const stops=[[59,79,216],[79,193,198],[247,228,99],[232,69,44]];
 const col=t=>{t=Math.max(0,Math.min(.999,t))*3;const i=Math.floor(t),f=t-i,a=stops[i],b=stops[i+1];return`rgb(${a.map((v,k)=>Math.round(v+(b[k]-v)*f)).join(',')})`};
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let W=0,H=0,S=26,dpr=1;
-const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);S=W<600?20:26};
+const LUT=[...Array(64)].map((_,i)=>col(i/63));
+const rmq=matchMedia('(prefers-reduced-motion: reduce)');
+const weak=!fine||(navigator.hardwareConcurrency||8)<=4;
+let calm=false;try{calm=localStorage.getItem('calm')==='1'}catch(err){}
+const still2=()=>calm||rmq.matches;
+let W=0,H=0,S=28,cols=0,rows=0,heat=new Float32Array(0),px=-999,py=-999,lx=-999,ly=-999,raf=0,lastT=0;
+const size=force=>{
+  const r=cv.getBoundingClientRect(),nw=Math.round(r.width),nh=Math.round(r.height);
+  if(!force&&nw===W&&Math.abs(nh-H)<150)return;
+  W=nw;H=nh;cv.width=W;cv.height=H;S=W<600?22:28;cols=Math.ceil(W/S);rows=Math.ceil(H/S);heat=new Float32Array(cols*rows);
+};
+const stamp=(x,y,amt)=>{
+  const R=W<600?90:150,cx0=Math.floor(x/S),cy0=Math.floor(y/S),n=Math.ceil(R/S);
+  for(let j=cy0-n;j<=cy0+n;j++)for(let i=cx0-n;i<=cx0+n;i++){
+    if(i<0||j<0||i>=cols||j>=rows)continue;
+    const dx=(i+.5)*S-x,dy=(j+.5)*S-y,d=Math.sqrt(dx*dx+dy*dy);
+    if(d<R){const k=j*cols+i;heat[k]=Math.min(1,heat[k]+amt*(1-d/R)**2)}
+  }
+};
+const move=(x,y)=>{
+  px=x;py=y;
+  if(lx>-900){const dx=x-lx,dy=y-ly,steps=Math.min(12,Math.ceil(Math.hypot(dx,dy)/(S*.8)));for(let s=1;s<=steps;s++)stamp(lx+dx*s/steps,ly+dy*s/steps,.64/steps)}
+  else stamp(x,y,.4);
+  lx=x;ly=y;kick();
+};
+const off=()=>{lx=ly=-999;px=py=-999;kick()};
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')move(e.clientX,e.clientY)},{passive:true});
+addEventListener('pointerdown',e=>{stamp(e.clientX,e.clientY,1);if(e.pointerType!=='mouse'){px=e.clientX;py=e.clientY}kick()},{passive:true});
+addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')off()},{passive:true});
+addEventListener('pointercancel',off,{passive:true});
+document.addEventListener('mouseleave',off);
 const draw=t=>{
   cx.fillStyle='#0b1433';cx.fillRect(0,0,W,H);
-  const g=3,cols=Math.ceil(W/S),rows=Math.ceil(H/S);
+  const g=3,tt=(still2()||weak)?0:t;
   for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
-    const nx=x/cols,ny=y/rows;
-    let v=.5+.28*Math.sin(nx*7+t*.0004)+.22*Math.sin(ny*5-t*.0003+nx*3)+.18*Math.sin((nx+ny)*11+t*.0006);
-    v=v*(.35+.85*nx);
-    const hot=((x*73856093)^(y*19349663))%97===0;
-    cx.fillStyle=col(hot?.95:v*.9);
-    cx.globalAlpha=hot?.95:.18+.62*Math.max(0,Math.min(1,v));
+    const nx=x/cols,ny=y/rows,k=y*cols+x;
+    let v=.5+.28*Math.sin(nx*7+tt*.0004)+.22*Math.sin(ny*5-tt*.0003+nx*3)+.18*Math.sin((nx+ny)*11+tt*.0006);
+    v=Math.max(0,Math.min(1,v*(.35+.7*nx)));
+    const h=heat[k],a=Math.min(.75,.06+.22*v+h*.8);
+    if(a<.03)continue;
+    cx.globalAlpha=a;
+    cx.fillStyle=LUT[(Math.min(1,v*.55+h*.9)*63)|0];
     cx.fillRect(x*S,y*S,S-g,S-g);
   }
   cx.globalAlpha=1;
+  if(px>-900){const gr=cx.createRadialGradient(px,py,0,px,py,W<600?120:220);gr.addColorStop(0,'rgba(79,193,198,.14)');gr.addColorStop(1,'rgba(79,193,198,0)');cx.fillStyle=gr;cx.fillRect(0,0,W,H)}
 };
-const loop=t=>{draw(t);if(!still)rf=requestAnimationFrame(loop)};
-let rf=0;
-const ro=new ResizeObserver(()=>{size();if(still)draw(0)});ro.observe(cv);
-size();
-if(still)draw(0);else rf=requestAnimationFrame(loop);
-const io=new IntersectionObserver(e=>{if(still)return;if(e[0].isIntersecting){if(!rf)rf=requestAnimationFrame(loop)}else{cancelAnimationFrame(rf);rf=0}});io.observe(cv);
+const ambient=()=>!still2()&&!weak;
+const frame=t=>{
+  raf=0;
+  if(document.hidden||!sheet.hidden||!lb.hidden)return;
+  let hot=false;const decay=still2()?.86:.955;
+  for(let i=0;i<heat.length;i++){if(heat[i]>.002){heat[i]*=decay;hot=true}else heat[i]=0}
+  if(hot||t-lastT>=40||!lastT){draw(t);lastT=t}
+  if(hot||ambient())raf=requestAnimationFrame(frame);
+};
+const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+const setCalm=v=>{calm=v;$('calm').setAttribute('aria-pressed',String(v));$('calm').title=v?'Resume the moving background':'Pause the moving background';if($('calm').textContent)$('calm').textContent=v?'Resume background':'Pause background';try{localStorage.setItem('calm',v?'1':'0')}catch(err){}draw(lastT);kick()};
+$('calm').addEventListener('click',()=>setCalm(!calm));
+if(rmq.addEventListener)rmq.addEventListener('change',()=>{draw(lastT);kick()});
+addEventListener('resize',()=>{size(false);draw(lastT);kick()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)kick()});
+size(true);setCalm(calm);draw(0);kick();
 }
 </script>
 </body>
